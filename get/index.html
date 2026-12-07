@@ -16,12 +16,16 @@
     (function () {
       var IOS_ID = '6800459830';
       var ANDROID_ID = 'com.brianfisher.bookapp.android';
-      var APPLE = 'https://apps.apple.com/app/id' + IOS_ID;
-      var PLAY = 'https://play.google.com/store/apps/details?id=' + ANDROID_ID;
+      var params = new URLSearchParams(location.search);
+      // Campaign tag so installs from this link can be counted: /get?c=tiktok -> get-tiktok.
+      var CAMPAIGN = ('get' + (params.get('c') ? '-' + params.get('c') : '')).toLowerCase().replace(/[^a-z0-9-]+/g, '-').slice(0, 40);
+      var APPLE_TAGS = '?pt=118363493&ct=' + CAMPAIGN + '&mt=8';
+      var APPLE = 'https://apps.apple.com/app/id' + IOS_ID + APPLE_TAGS;
+      var PLAY = 'https://play.google.com/store/apps/details?id=' + ANDROID_ID +
+        '&referrer=' + encodeURIComponent('utm_source=booktrace.app&utm_medium=link&utm_campaign=' + CAMPAIGN);
       window.BOOKTRACE_STORES = { apple: APPLE, play: PLAY };
 
       var ua = navigator.userAgent || '';
-      var params = new URLSearchParams(location.search);
       if (params.has('stay')) return; // ?stay shows the page without redirecting (for checking it)
 
       var isIOS = /iPhone|iPad|iPod/i.test(ua) ||
@@ -44,7 +48,7 @@
       }
 
       if (isIOS) {
-        go(inApp ? 'itms-apps://apps.apple.com/app/id' + IOS_ID : APPLE, inApp ? APPLE : null);
+        go(inApp ? 'itms-apps://apps.apple.com/app/id' + IOS_ID + APPLE_TAGS : APPLE, inApp ? APPLE : null);
       } else if (isAndroid) {
         // Always the https link: in an Android WebView a market:// link the host app doesn't handle
         // replaces this page with an error page, and the fallback timer dies with it.
@@ -86,6 +90,8 @@
   <script>
     // If the redirect was blocked, put the visitor's own store first and highlight it.
     (function () {
+      document.getElementById('apple').href = window.BOOKTRACE_STORES.apple;
+      document.getElementById('play').href = window.BOOKTRACE_STORES.play;
       var ua = navigator.userAgent || '';
       var android = /Android/i.test(ua);
       var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);

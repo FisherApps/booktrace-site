@@ -1,102 +1,92 @@
+// Website analytics: PostHog in cookieless mode (nothing stored in the browser, no banner),
+// plus campaign tags on every App Store and Google Play link so installs can be traced to the page.
 (() => {
-  const measurementId = 'G-6KKHMR7384';
-  const consentKey = 'booktrace_analytics_consent';
-  let loaded = false;
+  const POSTHOG_KEY = 'phc_oe5J4EUxbhKcMhbEoamSsGyLmBJgoX8w2wrmpkrqxDGR';
+  const APPLE_PROVIDER = '118363493';
   let calculatorTimer;
 
-  window.dataLayer = window.dataLayer || [];
-  window.gtag = window.gtag || function gtag() { window.dataLayer.push(arguments); };
+  // Campaign name for this page: its path, e.g. /best-book-tracker-app/ -> best-book-tracker-app.
+  // App Store Connect accepts campaign names up to 40 characters.
+  const pagePath = window.location.pathname;
+  const campaign = (pagePath.replace(/index\.html$/, '').replace(/^\/+|\/+$/g, '').replace(/[^a-z0-9]+/gi, '-') || 'home')
+    .toLowerCase().slice(0, 40);
 
-  window.gtag('consent', 'default', {
-    analytics_storage: 'denied',
-    ad_storage: 'denied',
-    ad_user_data: 'denied',
-    ad_personalization: 'denied'
-  });
-
-  function readConsent() {
-    try { return window.localStorage.getItem(consentKey); } catch (_) { return null; }
+  function tagStoreLink(link) {
+    let url;
+    try { url = new URL(link.href); } catch (_) { return; }
+    if (url.hostname === 'apps.apple.com') {
+      url.searchParams.set('pt', APPLE_PROVIDER);
+      url.searchParams.set('ct', campaign);
+      url.searchParams.set('mt', '8');
+    } else if (url.hostname === 'play.google.com') {
+      url.searchParams.set('referrer', `utm_source=booktrace.app&utm_medium=website&utm_campaign=${campaign}`);
+    } else {
+      return;
+    }
+    link.href = url.toString();
   }
 
-  function saveConsent(value) {
-    try { window.localStorage.setItem(consentKey, value); } catch (_) { /* Continue for this page only. */ }
+  function tagAllStoreLinks() {
+    document.querySelectorAll('a[href*="apps.apple.com"], a[href*="play.google.com"]').forEach(tagStoreLink);
   }
 
-  function loadAnalytics() {
-    if (loaded) return;
-    loaded = true;
-    window.gtag('consent', 'update', { analytics_storage: 'granted' });
-    window.gtag('js', new Date());
-    window.gtag('config', measurementId, {
-      allow_google_signals: false,
-      allow_ad_personalization_signals: false
+  // Load PostHog. Calls made before the library arrives are queued and replayed.
+  const queue = [];
+  function capture(name, properties = {}, options) {
+    if (window.posthog?.__loaded) window.posthog.capture(name, properties, options);
+    else queue.push([name, properties, options]);
+  }
+
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://us-assets.i.posthog.com/static/array.js';
+  script.onload = () => {
+    window.posthog.init(POSTHOG_KEY, {
+      api_host: 'https://us.i.posthog.com',
+      cookieless_mode: 'always',
+      persistence: 'memory',
+      person_profiles: 'never',
+      autocapture: false,
+      capture_pageview: true,
+      capture_pageleave: true,
+      disable_session_recording: true,
+      disable_surveys: true,
+      advanced_disable_flags: true,
+      before_send: (event) => {
+        if (event) event.properties = { ...event.properties, source: 'website', page_campaign: campaign };
+        return event;
+      },
+      loaded: () => queue.splice(0).forEach((args) => window.posthog.capture(...args))
     });
+  };
+  document.head.appendChild(script);
 
-    const script = document.createElement('script');
-    script.async = true;
-    script.src = `https://www.googletagmanager.com/gtag/js?id=${measurementId}`;
-    document.head.appendChild(script);
-  }
-
-  function track(name, parameters = {}) {
-    if (!loaded) return;
-    window.gtag('event', name, parameters);
-  }
-
-  function dismissBanner(value) {
-    saveConsent(value);
-    document.querySelector('.analytics-consent')?.remove();
-    if (value === 'granted') loadAnalytics();
-  }
-
-  function showConsentBanner() {
-    const banner = document.createElement('aside');
-    banner.className = 'analytics-consent';
-    banner.setAttribute('aria-label', 'Analytics preference');
-    banner.innerHTML = `
-      <div>
-        <strong>Help improve Booktrace</strong>
-        <p>Allow anonymous website analytics so we can learn which pages lead listeners to the app. No advertising and no book or listening data.</p>
-      </div>
-      <div class="analytics-consent-actions">
-        <button type="button" data-consent="denied">No thanks</button>
-        <button type="button" class="allow" data-consent="granted">Allow analytics</button>
-      </div>`;
-    banner.addEventListener('click', (event) => {
-      const choice = event.target.closest('[data-consent]')?.dataset.consent;
-      if (choice) dismissBanner(choice);
-    });
-    document.body.appendChild(banner);
-  }
-
-  document.addEventListener('click', (event) => {
-    const link = event.target.closest('a[href*="apps.apple.com"]');
-    if (!link) return;
-    track('app_store_click', {
-      link_url: link.href,
-      link_text: link.textContent.trim().replace(/\s+/g, ' ').slice(0, 100),
-      page_path: window.location.pathname
-    });
-  });
-
+  // Store taps: which page, which store, which button.
   document.addEventListener('click', (event) => {
     const link = event.target.closest('a');
     if (!link) return;
+    const store = link.hostname === 'apps.apple.com' ? 'app_store' : link.hostname === 'play.google.com' ? 'google_play' : null;
+    if (store) {
+      tagStoreLink(link);
+      capture('store_click', {
+        store,
+        page_path: pagePath,
+        link_text: link.textContent.trim().replace(/\s+/g, ' ').slice(0, 100),
+        link_location: link.closest('header, nav') ? 'header' : link.closest('footer') ? 'footer' : 'body'
+      }, { transport: 'sendBeacon' });
+      return;
+    }
     if (link.matches('a[download]')) {
-      track('press_asset_download', {
-        file_url: link.href,
-        file_label: link.textContent.trim().replace(/\s+/g, ' ').slice(0, 100),
-        page_path: window.location.pathname
-      });
+      capture('press_asset_download', { file_url: link.href, page_path: pagePath });
     }
     if (link.href.startsWith('mailto:')) {
-      track('contact_click', { page_path: window.location.pathname });
+      capture('contact_click', { page_path: pagePath });
     }
   });
 
   document.addEventListener('booktrace:track', (event) => {
     if (!event.detail?.name) return;
-    track(event.detail.name, event.detail.parameters || {});
+    capture(event.detail.name, event.detail.parameters || {});
   });
 
   document.addEventListener('input', (event) => {
@@ -105,7 +95,7 @@
     window.clearTimeout(calculatorTimer);
     calculatorTimer = window.setTimeout(() => {
       if (calculator.id === 'goal-calculator') {
-        track('goal_calculator_used', {
+        capture('goal_calculator_used', {
           audiobook_minutes: Math.round((Number(document.querySelector('#goal-hours')?.value) || 0) * 60 + (Number(document.querySelector('#goal-minutes')?.value) || 0)),
           playback_speed: Number(document.querySelector('#goal-speed')?.value) || 1,
           days_to_finish: Number(document.querySelector('#goal-days')?.value) || 1
@@ -115,17 +105,13 @@
       const hours = Number(document.querySelector('#hours')?.value) || 0;
       const minutes = Number(document.querySelector('#minutes')?.value) || 0;
       const speed = Number(document.querySelector('#speed')?.value) || 1;
-      track('calculator_used', {
-        audiobook_minutes: Math.round(hours * 60 + minutes),
-        playback_speed: speed
-      });
+      capture('calculator_used', { audiobook_minutes: Math.round(hours * 60 + minutes), playback_speed: speed });
     }, 700);
   });
 
-  const consent = readConsent();
-  if (consent === 'granted') loadAnalytics();
-  else if (consent !== 'denied') {
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', showConsentBanner);
-    else showConsentBanner();
-  }
+  // The old consent choice is no longer used.
+  try { window.localStorage.removeItem('booktrace_analytics_consent'); } catch (_) { /* ignore */ }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', tagAllStoreLinks);
+  else tagAllStoreLinks();
 })();
