@@ -3,129 +3,113 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#161419">
+  <meta name="theme-color" content="#dce4d6">
   <title>Booktrace for Android: Book Tracker With a Bookshelf Widget</title>
-  <meta name="description" content="Booktrace is on Google Play: a book tracking app for Android with a bookshelf you arrange and a bookshelf widget for your home screen. Barcode, cover and spine scanning, reading sessions, stats, and Goodreads import.">
+  <meta name="description" content="Booktrace for Android puts your books on a wooden shelf you arrange and on your home screen as a widget. Add books by barcode, cover or spine photo, track reading sessions, and import from Goodreads.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://booktrace.app/android/">
   <meta property="og:site_name" content="Booktrace">
   <meta property="og:title" content="Booktrace for Android">
-  <meta property="og:description" content="Your books on a shelf you arrange, and on your home screen as a widget. Now on Google Play.">
+  <meta property="og:description" content="Booktrace for Android puts your books on a wooden shelf you arrange and on your home screen as a widget. Add books by barcode, cover or spine photo, track reading sessions, and import from Goodreads.">
   <meta property="og:url" content="https://booktrace.app/android/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://booktrace.app/assets/og-booktrace.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../assets/app-icon.png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/app-icon.png">
+  <link rel="preload" href="/assets/fonts/tiktok-sans-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/tiktok-sans-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css">
   <script src="/analytics.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "name": "Booktrace for Android",
-        "url": "https://booktrace.app/android/",
-        "about": { "@id": "https://booktrace.app/#app" }
-      },
-      {
-        "@type": "MobileApplication",
-        "@id": "https://booktrace.app/android/#app",
-        "name": "Booktrace: Bookshelf & TBR",
-        "operatingSystem": "Android 8.0 or later",
-        "applicationCategory": "LifestyleApplication",
-        "url": "https://booktrace.app/android/",
-        "installUrl": "https://play.google.com/store/apps/details?id=com.brianfisher.bookapp.android",
-        "screenshot": "https://booktrace.app/assets/shot-android-widget.webp",
-        "author": { "@type": "Person", "@id": "https://booktrace.app/about/#brian-fisher", "name": "Brian Fisher" }
-      }
-    ]
+    "@type": "MobileApplication",
+    "name": "Booktrace: Bookshelf & TBR",
+    "operatingSystem": "Android 8.0 or later",
+    "applicationCategory": "LifestyleApplication",
+    "url": "https://booktrace.app/android/",
+    "installUrl": "https://play.google.com/store/apps/details?id=com.brianfisher.bookapp.android",
+    "screenshot": "https://booktrace.app/assets/raw-android-widget.webp",
+    "author": { "@type": "Person", "@id": "https://booktrace.app/about/#brian-fisher", "name": "Brian Fisher" }
   }
   </script>
 </head>
-<body class="home">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="shell header-inner">
-      <a class="brand" href="../" aria-label="Booktrace home">
-        <span class="brand-mark" aria-hidden="true"><img src="../assets/mark.svg" alt=""></span>
-        <span>Booktrace</span>
-      </a>
-      <nav class="desktop-nav" aria-label="Primary navigation">
-        <a href="../#bookshelf">Bookshelf</a>
-        <a href="../#widget">Widget</a>
-        <a href="../#tracking">Tracking</a>
-        <a href="./">Android</a>
-        <a href="../best-audiobook-tracker-app/">Compare</a>
-      </nav>
-      <a class="button button-small header-cta" href="https://play.google.com/store/apps/details?id=com.brianfisher.bookapp.android"><span>Google Play</span></a>
-    </div>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="page top">
+    <a class="logo" href="/"><img src="/assets/app-icon.png" alt="" width="30" height="30">Booktrace</a>
+    <nav aria-label="Main">
+      <a href="/iphone/">iPhone</a>
+      <a href="/android/" aria-current="page">Android</a>
+      <a class="hide-sm" href="/about/">About</a>
+    </nav>
   </header>
 
   <main id="main">
-    <section class="hero shell">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Now on Google Play</p>
-        <h1>Booktrace for Android. <em>Your shelf, on your home screen.</em></h1>
-        <p class="hero-lede">Booktrace is a book tracking app with a bookshelf you arrange yourself, spines out. On Android you can put that shelf on your home screen as a widget, add books by barcode, cover or spine photo, and track every book you read or listen to.</p>
-        <div class="hero-actions store-buttons">
-          <a class="button button-primary" href="https://play.google.com/store/apps/details?id=com.brianfisher.bookapp.android">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.2.2-.3.6-.3 1v17.6c0 .4.1.8.3 1l9.9-9.8-9.9-9.8Zm10.9 10.8 2.9 2.9-11.7 6.7c-.4.2-.8.3-1.1.2l9.9-9.8Zm0-2L4.6 1.2c.3-.1.7 0 1.1.2l11.7 6.7-2.9 2.9Zm3.9-2.4 3.1 1.8c.9.5.9 1.4 0 1.9l-3.1 1.8-3.1-3 3.1-2.5Z"/></svg>
-            <span><small>Get it on</small>Google Play</span>
-          </a>
-        </div>
-        <p class="trial-note">Android 8.0 or later <span>·</span> No account needed <span>·</span> Subscription or one-time Lifetime purchase</p>
+    <section class="page platform-hero">
+      <div class="copy">
+        <h1>Booktrace for Android</h1>
+        <p class="lede">Your books on a wooden shelf you arrange, spine out, and on your home screen as a widget in any size. Add books by barcode, cover or spine photo, and keep track of what you read.</p>
+        <div class="stores"><a class="store" href="https://play.google.com/store/apps/details?id=com.brianfisher.bookapp.android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.2.2-.3.6-.3 1v17.6c0 .4.1.8.3 1l9.9-9.8-9.9-9.8Zm10.9 10.8 2.9 2.9-11.7 6.7c-.4.2-.8.3-1.1.2l9.9-9.8Zm0-2L4.6 1.2c.3-.1.7 0 1.1.2l11.7 6.7-2.9 2.9Zm3.9-2.4 3.1 1.8c.9.5.9 1.4 0 1.9l-3.1 1.8-3.1-3 3.1-2.5Z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a></div>
+        <p style="font-size:15px">Needs Android 8.0 or later. No account to make.</p>
       </div>
-      <div class="hero-product" aria-label="Booktrace bookshelf widgets on an Android home screen">
-        <div class="orbit orbit-one" aria-hidden="true"></div>
-        <div class="orbit orbit-two" aria-hidden="true"></div>
-        <figure class="shot shot-hero">
-          <img src="../assets/shot-android-widget.webp" width="720" height="1280" alt="Two Booktrace bookshelf widgets on an Android home screen, with real book spines and a bust" fetchpriority="high">
-        </figure>
-      </div>
+      <div class="phones"><div class="phone"><img src="/assets/raw-android-widget.webp" width="640" height="1436" alt="An Android home screen with two Booktrace bookshelf widgets"></div></div>
     </section>
 
-    <section class="story shell" id="shelf">
-      <div class="story-copy">
-        <p class="eyebrow amber">Your bookshelf</p>
-        <h2>Move it, stack it, decorate it.</h2>
-        <p>Every book you add stands on a shelf, spine out. Lean books, stack them, turn one to show its cover, drag them into place, or sort by colour or height. Add a plant, a vase or a candlestick, and put your own photo or a theme behind the books.</p>
-        <ul class="clean-list">
-          <li><span>A shelf for each list:</span> your TBR, everything you’ve finished, your whole library, and any collection you make</li>
-          <li><span>The same shelf on your home screen,</span> in any widget size, exactly as you arranged it</li>
-          <li><span>One tap on the widget</span> opens that shelf</li>
-        </ul>
+    <section class="page split">
+      <div>
+        <h2>What you can do</h2>
       </div>
-      <div class="shot-stage">
-        <figure class="shot"><img src="../assets/shot-android-shelf.webp" width="720" height="1280" loading="lazy" alt="Booktrace bookshelf on Android with three shelves of spines, a bust, a cactus and a plant"></figure>
-      </div>
+      <ul class="checks">
+        <li>Add books by barcode, cover, spine photo, or search. A spine photo becomes that book’s spine on your shelf.</li>
+        <li>Lean, stack and face out books, sort by colour or height, add ornaments, and pick the wood and wallpaper.</li>
+        <li>Put any shelf on your home screen. There are also Reading, Reading room and Goal widgets.</li>
+        <li>Time reading sessions, with a notification to pause or stop while one runs.</li>
+        <li>Track print books and ebooks by page and audiobooks by the minute, with streaks, goals and a calendar of covers.</li>
+        <li>See every book you own as a wall of covers, and make collections.</li>
+        <li>Ask the spoiler-aware chat about the book. It only knows what you’ve read so far.</li>
+        <li>Import a Goodreads or Libby export.</li>
+      </ul>
     </section>
 
-    <section class="story story-reverse shell" id="scan">
-      <div class="story-copy">
-        <p class="eyebrow mint">Add books in seconds</p>
-        <h2>A barcode, a cover, or a spine.</h2>
-        <p>Search by title, author, narrator or ISBN, scan a barcode, or take a photo of a cover or spine. Booktrace finds the book, and a spine photo becomes that book’s spine on your shelf. Already on Goodreads or Libby? Import the export file and your shelves, ratings, finish dates and formats come along.</p>
+    <section class="page split">
+      <div>
+        <h2>Not on Android yet</h2>
       </div>
-      <div class="shot-stage">
-        <figure class="shot"><img src="../assets/shot-android-scan.webp" width="720" height="1280" loading="lazy" alt="Booktrace add-book screen on Android with search and Barcode, Cover and Spine buttons"></figure>
-      </div>
+      <p>Photographing a whole row of spines at once, the flip-through TBR crate and Pick one, the map of where you read, Live Activities and Siri Shortcuts are on <a href="/iphone/">iPhone</a> for now.</p>
     </section>
 
-    <section class="resource-faq shell" id="faq">
-      <p class="eyebrow amber">Android and iPhone</p>
-      <h2>What’s in Booktrace for Android</h2>
-      <div class="faq-grid">
-        <article><h3>On Android and iPhone</h3><p>The bookshelf and its decorations, your photo behind the books, the bookshelf widget plus Reading, Reading room and Goal widgets, reading and listening sessions (with a notification while one runs), streaks, goals, stats and the calendar of covers, My Wall, collections, notes and quotes, spoiler-aware chat, and Goodreads and Libby import.</p></article>
-        <article><h3>iPhone only, for now</h3><p>Photographing a whole row of spines at once, the flip-through TBR crate and Pick one, the map of where you read, Live Activities and the Dynamic Island, and Siri Shortcuts.</p></article>
-        <article><h3>Is Booktrace free on Android?</h3><p>No. Booktrace needs a weekly or yearly subscription or a one-time Lifetime purchase through Google Play. Some plans include a free trial, and its length is shown before you confirm. You can cancel any time in Google Play.</p></article>
-        <article><h3>Can I move from iPhone to Android?</h3><p>Booktrace has no accounts and keeps your library on your phone, so it doesn’t sync between an iPhone and an Android phone. A Goodreads or Libby export can be imported on either.</p></article>
+    <section class="page faq" aria-labelledby="q">
+      <h2 id="q">Questions</h2>
+      <dl>
+        <div><dt>Can I move my library from iPhone to Android?</dt><dd>Not directly. There’s no account, so each phone keeps its own library. You can import the same Goodreads or Libby export on both.</dd></div>
+        <div><dt>Something not working?</dt><dd>Send it from the You tab in the app, or email <a href="mailto:brian@booktrace.app">brian@booktrace.app</a>.</dd></div>
+      </dl>
+    </section>
+
+    <section class="get">
+      <div class="page">
+        <h2>Put your shelf on your Android phone.</h2>
+        <div class="stores"><a class="store" href="https://play.google.com/store/apps/details?id=com.brianfisher.bookapp.android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.2.2-.3.6-.3 1v17.6c0 .4.1.8.3 1l9.9-9.8-9.9-9.8Zm10.9 10.8 2.9 2.9-11.7 6.7c-.4.2-.8.3-1.1.2l9.9-9.8Zm0-2L4.6 1.2c.3-.1.7 0 1.1.2l11.7 6.7-2.9 2.9Zm3.9-2.4 3.1 1.8c.9.5.9 1.4 0 1.9l-3.1 1.8-3.1-3 3.1-2.5Z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a></div>
       </div>
-      <p style="margin-top:40px"><a class="story-link" href="../">See everything Booktrace does <span aria-hidden="true">→</span></a> &nbsp; <a class="story-link" href="https://apps.apple.com/app/id6800459830">On an iPhone? Get it on the App Store <span aria-hidden="true">→</span></a></p>
     </section>
   </main>
 
-  <footer class="site-footer"><div class="shell footer-inner"><div><a class="brand" href="../"><span class="brand-mark" aria-hidden="true"><img src="../assets/mark.svg" alt=""></span><span>Booktrace</span></a><p>Your books, on a shelf. iPhone and Android.</p></div><nav aria-label="Footer navigation"><a href="../">Home</a><a href="../best-audiobook-tracker-app/">Tracker comparison</a><a href="../about/">About</a><a href="../press/">Press kit</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../support.html">Support</a><a href="mailto:brian@booktrace.app">Contact</a></nav></div></footer>
+  <footer>
+    <div class="page">
+      <a href="/iphone/">iPhone</a>
+      <a href="/android/">Android</a>
+      <a href="/best-audiobook-tracker-app/">Tracker comparison</a>
+      <a href="/audiobook-length/">Audiobook lengths</a>
+      <a href="/audiobook-tools/">Reading tools</a>
+      <a href="/about/">About</a>
+      <a href="/press/">Press</a>
+      <a href="/support.html">Support</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <span class="made">Made by Brian Fisher</span>
+    </div>
+  </footer>
 </body>
 </html>
