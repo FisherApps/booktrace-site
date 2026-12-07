@@ -1,15 +1,20 @@
 # Booktrace
 
-> Booktrace is a book tracker for iPhone that works equally for print books, ebooks, and audiobooks. Print books and ebooks are tracked by page (page counts fill in automatically); audiobooks are tracked by chapter, runtime, narrator, and playback speed. Every format gets reading and listening sessions, time remaining, notes, ratings, shelves, goals (including pages goals), and statistics in one library.
+> Booktrace is a book tracker for iPhone and Android where your books sit spine out on a wooden shelf you arrange, and any shelf can go on your home screen as a widget. A photo of a book's spine becomes that book's spine on the shelf; on iPhone you can photograph a whole row of a real bookshelf and every spine is added. Print books and ebooks are tracked by page and audiobooks by the minute, with a reading timer, streaks, goals and a calendar of covers.
 
-Booktrace is a companion tracker, not an ebook reader or audiobook player. People keep reading on paper or in Kindle, Apple Books, or Libby, and keep listening in Audible, Spotify, Everand, or another player, then keep one reading history in Booktrace. Goodreads and Libby export files can be imported (shelves, ratings, finish dates, formats, and page counts). It does not sign in to or sync private accounts on those services.
-
-No Booktrace account is required. The reader's library, notes, and reading history stay on the iPhone. Optional spoiler-aware AI discussion sends the conversation and current reading position to an AI provider.
+Booktrace is a paid app (weekly, yearly or lifetime purchase; no free version). There is no Booktrace account and no social feed: the library stays on the phone. Goodreads and Libby export files can be imported. Optional spoiler-aware AI chat about a book sends the conversation and current reading position to an AI provider. Some features (whole-row shelf photos, the TBR crate, Live Activities, Siri Shortcuts, the reading map) are iPhone-only for now.
 
 ## Primary links
 
 - [Booktrace home](https://booktrace.app/)
+- [Booktrace for iPhone](https://booktrace.app/iphone/)
+- [Booktrace for Android](https://booktrace.app/android/)
+- [Goodreads alternatives in 2026: 8 book apps compared](https://booktrace.app/goodreads-alternatives/)
 - [Download on the App Store](https://apps.apple.com/app/id6800459830)
+- [Get it on Google Play](https://play.google.com/store/apps/details?id=com.brianfisher.bookapp.android)
+
+## Guides and tools
+
 - [Track audiobooks across apps](https://booktrace.app/track-audiobooks-across-apps/)
 - [Audiobook tools](https://booktrace.app/audiobook-tools/)
 - [Audiobook speed calculator](https://booktrace.app/audiobook-speed-calculator/)

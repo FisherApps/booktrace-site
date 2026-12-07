@@ -11,7 +11,14 @@
   const campaign = (pagePath.replace(/index\.html$/, '').replace(/^\/+|\/+$/g, '').replace(/[^a-z0-9]+/gi, '-') || 'home')
     .toLowerCase().slice(0, 40);
 
+  // Only Booktrace's own listings. Guides also link to other apps' store pages; those keep their
+  // URLs untouched and are counted as other_app_click, so store_click stays a Booktrace-only number.
+  function isBooktraceStoreLink(link) {
+    return /\/id6800459830(?:[/?#]|$)/.test(link.href) || /[?&]id=com\.brianfisher\.bookapp\.android(?:&|$)/.test(link.href);
+  }
+
   function tagStoreLink(link) {
+    if (!isBooktraceStoreLink(link)) return;
     let url;
     try { url = new URL(link.href); } catch (_) { return; }
     if (url.hostname === 'apps.apple.com') {
@@ -66,6 +73,10 @@
     const link = event.target.closest('a');
     if (!link) return;
     const store = link.hostname === 'apps.apple.com' ? 'app_store' : link.hostname === 'play.google.com' ? 'google_play' : null;
+    if (store && !isBooktraceStoreLink(link)) {
+      capture('other_app_click', { store, page_path: pagePath, url: link.href.slice(0, 200) }, { transport: 'sendBeacon' });
+      return;
+    }
     if (store) {
       tagStoreLink(link);
       capture('store_click', {

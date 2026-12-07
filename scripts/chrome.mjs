@@ -4,7 +4,7 @@
 // It is idempotent, so it is safe to run on pages that were already converted.
 // Used by scripts/restyle-pages.mjs (all hand-written pages) and scripts/generate-book-pages.mjs.
 
-export const CSS_VERSION = "20261207d";
+export const CSS_VERSION = "20261207e";
 
 const APPLE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.9c0-2.6 2.1-3.9 2.2-4-1.2-1.8-3.1-2-3.8-2-1.6-.2-3.2 1-4 .9-.8 0-2-1-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.4-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.9 1.4-3-.1 0-2.7-1-2.7-3.7ZM14 5.2c.7-.9 1.2-2.1 1.1-3.2-1.1 0-2.4.7-3.2 1.6-.7.8-1.3 2-1.1 3.1 1.2.1 2.4-.6 3.2-1.5Z"/></svg>';
 const PLAY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.2.2-.3.6-.3 1v17.6c0 .4.1.8.3 1l9.9-9.8-9.9-9.8Zm10.9 10.8 2.9 2.9-11.7 6.7c-.4.2-.8.3-1.1.2l9.9-9.8Zm0-2L4.6 1.2c.3-.1.7 0 1.1.2l11.7 6.7-2.9 2.9Zm3.9-2.4 3.1 1.8c.9.5.9 1.4 0 1.9l-3.1 1.8-3.1-3 3.1-2.5Z"/></svg>';
@@ -40,7 +40,8 @@ export const FOOTER = `<footer>
     <div class="page links">
       <a href="/iphone/">iPhone</a>
       <a href="/android/">Android</a>
-      <a href="/best-audiobook-tracker-app/">Tracker comparison</a>
+      <a href="/goodreads-alternatives/">Goodreads alternatives</a>
+      <a href="/best-audiobook-tracker-app/">Audiobook trackers</a>
       <a href="/audiobook-length/">Audiobook lengths</a>
       <a href="/audiobook-tools/">Reading tools</a>
       <a href="/about/">About</a>
