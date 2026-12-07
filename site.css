@@ -66,10 +66,10 @@ p { margin: 0; }
 .hero { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: 56px; align-items: center; min-height: min(calc(100svh - 76px), 860px); padding: 12px 0 40px; }
 .hero .copy { gap: 26px; }
 .hero h1 { max-width: 11ch; }
-.stage { --sh: clamp(560px, calc(100svh - 140px), 740px); position: relative; height: var(--sh); border-radius: 40px; background: var(--honey); display: grid; place-items: center; }
-.stage .phone { width: calc(var(--sh) * 0.86 * 0.46); }
-.stage .f-widget { width: 46%; max-width: 330px; top: 7%; left: -6%; transform: rotate(-4deg); }
-.stage .f-session { width: 50%; max-width: 350px; bottom: 9%; right: -5%; transform: rotate(3deg); }
+.stage { --sh: clamp(560px, calc(100svh - 140px), 740px); position: relative; height: var(--sh); border-radius: 40px; background: var(--honey); overflow: hidden; }
+.stage .phone { position: absolute; left: 50%; top: 7%; width: calc(var(--sh) * 0.86 * 0.46); transform: translateX(-30%); }
+.stage .f-widget { width: 46%; max-width: 310px; top: 16%; left: 5%; border-radius: 22px; }
+.stage .f-session { width: 52%; max-width: 340px; bottom: 11%; right: 4%; border-radius: 22px; }
 
 /* Sections */
 .section { padding: 140px 0 0; }
@@ -84,7 +84,11 @@ p { margin: 0; }
 .band { margin-top: 140px; padding: 110px 0; background: var(--honey); }
 .band .head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 72px; align-items: end; margin-bottom: 64px; }
 .band .head p { color: #4a3f2e; max-width: var(--measure); }
-.band .phone { width: 290px; }
+.band .phone { width: 270px; }
+.shots { display: flex; justify-content: center; align-items: flex-end; gap: 40px; }
+.shots figure { margin: 0; }
+.shots .photo { width: 460px; height: auto; border-radius: 32px; box-shadow: 0 30px 60px -24px rgba(27, 25, 27, 0.5); }
+.shots figcaption { margin-top: 16px; font-size: 15px; color: #4a3f2e; text-align: center; }
 .cap { margin-top: 16px; font-size: 14px; color: var(--ink-2); text-align: center; }
 .band .cap { color: #4a3f2e; }
 
@@ -108,8 +112,11 @@ p { margin: 0; }
 .get .store { background: #fff; color: var(--ink); }
 .get .store:hover { background: #eee; }
 
-footer { padding: 36px 0 56px; background: var(--ink); color: #a9a3a7; font-size: 15px; }
-footer .page { display: flex; flex-wrap: wrap; gap: 12px 26px; padding-top: 28px; border-top: 1px solid rgba(255,255,255,.12); }
+footer { padding: 8px 0 56px; background: var(--ink); color: #a9a3a7; font-size: 15px; }
+footer .brand { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 0 0 28px; }
+footer .brand .logo { color: #fff; }
+footer .brand p { color: #a9a3a7; }
+footer .links { display: flex; flex-wrap: wrap; gap: 12px 26px; padding-top: 28px; border-top: 1px solid rgba(255,255,255,.12); }
 footer a { text-decoration: none; }
 footer a:hover { color: #fff; }
 footer .made { margin-left: auto; }
@@ -147,11 +154,16 @@ footer .made { margin-left: auto; }
   .hero .lede { font-size: 17px; }
   .hero .stores .store { flex: 1; justify-content: center; padding: 0 12px; height: 50px; }
   .hero .stores .store b { font-size: 16px; }
-  .stage { --sh: 440px; border-radius: 28px; }
-  .stage .phone { border-radius: 30px; padding: 5px; }
+  .stage { --sh: 460px; border-radius: 28px; }
+  .stage .phone { border-radius: 30px; padding: 5px; top: 7%; transform: translateX(-24%); }
   .stage .phone img { border-radius: 25px; }
-  .stage .f-widget { width: 52%; left: -2%; top: 6%; }
-  .stage .f-session { width: 60%; right: 3%; bottom: 6%; }
+  .stage .f-widget { width: 52%; left: 4%; top: 16%; border-radius: 14px; }
+  .stage .f-session { width: 66%; right: 4%; bottom: 10%; border-radius: 14px; }
+  .shots { gap: 12px; }
+  .shots figure { flex: 1; min-width: 0; }
+  .shots .photo { width: 100%; border-radius: 20px; }
+  .shots .phone { width: 100%; padding: 5px; border-radius: 26px; }
+  .shots .phone img { border-radius: 21px; }
   .panel { border-radius: 28px; padding: 36px 0; }
   .phone { width: 250px; border-radius: 40px; }
   .phone img, .phone video { border-radius: 33px; }
