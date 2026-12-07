@@ -67,9 +67,13 @@ p { margin: 0; }
 .hero .copy { gap: 26px; }
 .hero h1 { max-width: 11ch; }
 .stage { --sh: clamp(560px, calc(100svh - 140px), 740px); position: relative; height: var(--sh); border-radius: 40px; background: var(--honey); overflow: hidden; }
-.stage .phone { position: absolute; left: 50%; top: 7%; width: calc(var(--sh) * 0.86 * 0.46); transform: translateX(-30%); }
-.stage .f-widget { width: 46%; max-width: 310px; top: 16%; left: 5%; border-radius: 22px; }
-.stage .f-session { width: 52%; max-width: 340px; bottom: 11%; right: 4%; border-radius: 22px; }
+.stage { --cw: calc(var(--sh) * 0.37); --sw: calc(var(--sh) * 0.305); --ov: calc(var(--sw) * 0.3); }
+.stage .phone { position: absolute; top: 50%; left: 50%; }
+.stage .main { width: var(--cw); transform: translate(-50%, -50%); z-index: 2; box-shadow: 0 0 0 1px rgba(0,0,0,.5), 0 40px 70px -20px rgba(27, 25, 27, 0.55); }
+.stage .side { width: var(--sw); padding: 6px; border-radius: 38px; z-index: 1; }
+.stage .side img { border-radius: 32px; }
+.stage .left { transform: translate(calc(-50% - var(--cw) / 2 - var(--sw) / 2 + var(--ov)), -46%); }
+.stage .right { transform: translate(calc(-50% + var(--cw) / 2 + var(--sw) / 2 - var(--ov)), -46%); }
 
 /* Sections */
 .section { padding: 140px 0 0; }
@@ -154,11 +158,12 @@ footer .made { margin-left: auto; }
   .hero .lede { font-size: 17px; }
   .hero .stores .store { flex: 1; justify-content: center; padding: 0 12px; height: 50px; }
   .hero .stores .store b { font-size: 16px; }
-  .stage { --sh: 460px; border-radius: 28px; }
-  .stage .phone { border-radius: 30px; padding: 5px; top: 7%; transform: translateX(-24%); }
-  .stage .phone img { border-radius: 25px; }
-  .stage .f-widget { width: 52%; left: 4%; top: 16%; border-radius: 14px; }
-  .stage .f-session { width: 66%; right: 4%; bottom: 10%; border-radius: 14px; }
+  .stage { --sh: 440px; border-radius: 28px; }
+  .stage { --cw: calc(var(--sh) * 0.36); --sw: calc(var(--sh) * 0.3); --ov: calc(var(--sw) * 0.32); }
+  .stage .phone { padding: 5px; border-radius: 28px; }
+  .stage .phone img { border-radius: 23px; }
+  .stage .side { padding: 4px; border-radius: 24px; }
+  .stage .side img { border-radius: 20px; }
   .shots { gap: 12px; }
   .shots figure { flex: 1; min-width: 0; }
   .shots .photo { width: 100%; border-radius: 20px; }
