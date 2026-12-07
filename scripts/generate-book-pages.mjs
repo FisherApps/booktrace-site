@@ -123,8 +123,8 @@ ${JSON.stringify({
 const foot = (depth) => `
   <footer class="site-footer">
     <div class="shell footer-inner">
-      <div><a class="brand" href="${depth}"><span class="brand-mark" aria-hidden="true"><img src="${depth}assets/mark.svg" alt=""></span><span>Booktrace</span></a><p>Pages or hours. Every book counts.</p></div>
-      <nav aria-label="Footer navigation"><a href="${depth}audiobook-length/">Audiobook lengths</a><a href="${depth}audiobook-tools/">Audiobook tools</a><a href="${depth}audiobook-goal-calculator/">Listening goals</a><a href="${depth}about/">About</a><a href="${depth}support.html">Support</a></nav>
+      <div><a class="brand" href="${depth}"><span class="brand-mark" aria-hidden="true"><img src="${depth}assets/mark.svg" alt=""></span><span>Booktrace</span></a><p>Your books, on a shelf. iPhone and Android.</p></div>
+      <nav aria-label="Footer navigation"><a href="${depth}audiobook-length/">Audiobook lengths</a><a href="${depth}audiobook-tools/">Audiobook tools</a><a href="${depth}audiobook-goal-calculator/">Listening goals</a><a href="${depth}about/">About</a><a href="${depth}support.html">Support</a><a href="${depth}android/">Booktrace for Android</a></nav>
     </div>
   </footer>
 </body>

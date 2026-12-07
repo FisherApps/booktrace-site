@@ -966,3 +966,24 @@ th, td { padding: 10px; border-bottom: 1px solid #ddd; text-align: left; vertica
 :focus-visible { outline: 3px solid var(--mint); outline-offset: 4px; }
 
 .difference.formats { background: transparent; border-top: 0; }
+
+/* Homepage (Dec 2026): store screenshots as cards, two store buttons */
+.button-secondary { background: var(--panel-2); color: var(--bone); border: 1px solid var(--line); }
+.button-secondary:hover { background: #37323c; }
+.store-buttons { display: flex; flex-wrap: wrap; gap: 14px; }
+.store-buttons-center { justify-content: center; position: relative; margin-top: 34px; }
+.shot { margin: 0; width: 330px; max-width: 100%; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 34px; border: 1px solid rgba(255, 255, 255, 0.12); box-shadow: 0 38px 80px rgba(0, 0, 0, 0.48); }
+.shot figcaption { margin-top: 14px; color: var(--muted); font-size: 13px; text-align: center; }
+.shot-hero { width: 340px; position: relative; z-index: 2; }
+.shot-stage { display: grid; place-items: center; padding-block: 10px; }
+.shot-stage-widget { align-self: center; padding-block: 70px; }
+.difference a { color: var(--bone); }
+.faq-grid a { color: var(--amber); }
+@media (max-width: 540px) {
+  .hero-actions.store-buttons { flex-direction: column; }
+  .shot, .shot-hero { width: min(78vw, 320px); }
+  .shot-stage-widget { padding-block: 10px 60px; }
+}
+.story-reverse .shot-stage { grid-column: 1; grid-row: 1; }
+@media (max-width: 820px) { .story-reverse .shot-stage { grid-column: 1; grid-row: 2; } }

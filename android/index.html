@@ -4,85 +4,128 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#161419">
-  <title>Booktrace for Android</title>
-  <meta name="description" content="The Booktrace Android test is full. Coming to Google Play soon.">
-  <meta name="robots" content="noindex">
+  <title>Booktrace for Android: Book Tracker With a Bookshelf Widget</title>
+  <meta name="description" content="Booktrace is on Google Play: a book tracking app for Android with a bookshelf you arrange and a bookshelf widget for your home screen. Barcode, cover and spine scanning, reading sessions, stats, and Goodreads import.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://booktrace.app/android/">
+  <meta property="og:site_name" content="Booktrace">
   <meta property="og:title" content="Booktrace for Android">
-  <meta property="og:description" content="The Android test is full. Coming to Google Play soon.">
+  <meta property="og:description" content="Your books on a shelf you arrange, and on your home screen as a widget. Now on Google Play.">
+  <meta property="og:url" content="https://booktrace.app/android/">
+  <meta property="og:type" content="website">
   <meta property="og:image" content="https://booktrace.app/assets/og-booktrace.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
-  <style>
-    :root {
-      --night: #161419; --panel: #252229; --panel-2: #2d2931;
-      --bone: #f3efe9; --soft: #b8b1b4; --muted: #8d878c;
-      --amber: #edbd72; --mint: #8ed9cb; --line: rgba(243, 239, 233, 0.12);
-      --display: "Iowan Old Style", Baskerville, Georgia, "Times New Roman", serif;
-      --body: Roboto, "Avenir Next", Avenir, -apple-system, "Segoe UI", sans-serif;
-    }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--night); color: var(--bone); font: 18px/1.5 var(--body); -webkit-font-smoothing: antialiased; }
-    main { width: min(560px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 56px; }
-    .top { display: flex; align-items: center; gap: 14px; }
-    .top img { width: 60px; height: 60px; border-radius: 14px; }
-    h1 { font: 700 34px/1.1 var(--display); margin: 22px 0 8px; }
-    .lede { color: var(--soft); margin: 0 0 22px; }
-    .warn { background: var(--panel); border: 2px solid var(--amber); border-radius: 18px; padding: 16px 18px; margin-bottom: 26px; }
-    .warn strong { color: var(--amber); display: block; font-size: 19px; margin-bottom: 4px; }
-    .warn p { margin: 0; color: var(--bone); }
-    .warn small { display: block; color: var(--soft); margin-top: 8px; font-size: 15px; }
-    .step { background: var(--panel); border-radius: 22px; padding: 20px 18px 18px; margin-bottom: 14px; border: 1px solid var(--line); transition: opacity .2s; }
-    .step.waiting { opacity: .55; }
-    .head { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
-    .num { flex: none; width: 38px; height: 38px; border-radius: 50%; background: var(--amber); color: var(--night); font-weight: 800; font-size: 20px; display: grid; place-items: center; }
-    .step.done .num { background: var(--mint); }
-    .step.done .num span { display: none; }
-    .step.done .num::after { content: "✓"; }
-    .head h2 { margin: 0; font-size: 22px; line-height: 1.2; }
-    .step p { margin: 0 0 14px; color: var(--soft); }
-    .step p b { color: var(--bone); }
-    .btn { display: block; text-align: center; text-decoration: none; background: var(--amber); color: var(--night); font-weight: 800; font-size: 20px; padding: 18px 16px; border-radius: 999px; }
-    .step.done .btn { background: var(--panel-2); color: var(--bone); border: 1px solid var(--line); }
-    .tip { margin-top: 12px !important; margin-bottom: 0 !important; font-size: 15px; color: var(--muted) !important; }
-    .doneflag { display: none; margin-top: 10px; color: var(--mint); font-weight: 700; font-size: 16px; text-align: center; }
-    .step.done .doneflag { display: block; }
-    .wait { margin: 4px 0 18px; padding: 26px 20px; border-radius: 24px; text-align: center; background: #2b2417; border: 3px solid var(--amber); }
-    .wait .big { font: 800 40px/1.05 var(--body); color: var(--amber); margin: 6px 0 10px; letter-spacing: -0.5px; }
-    .wait .clock { font: 800 56px/1 var(--body); color: var(--bone); font-variant-numeric: tabular-nums; margin: 14px 0 6px; }
-    .wait p { margin: 0; color: var(--bone); font-size: 18px; }
-    .wait .small { color: var(--soft); font-size: 16px; margin-top: 12px; }
-    .wait.ready { background: #17302b; border-color: var(--mint); }
-    .wait.ready .big, .wait.ready .clock { color: var(--mint); }
-    .after { margin-top: 28px; padding: 18px; border-radius: 18px; background: var(--panel); }
-    .after h3 { margin: 0 0 6px; font-size: 19px; }
-    .after p { margin: 0; color: var(--soft); }
-    .stuck { margin-top: 18px; color: var(--soft); font-size: 16px; }
-    .stuck a { color: var(--amber); }
-    .desktop { display: none; background: var(--panel-2); border-radius: 14px; padding: 12px 16px; margin-bottom: 18px; font-size: 16px; color: var(--soft); }
-    .desktop.show { display: block; }
-    .iphone { margin-top: 26px; text-align: center; font-size: 15px; color: var(--muted); }
-    .iphone a { color: var(--soft); }
-  </style>
+  <link rel="apple-touch-icon" href="../assets/app-icon.png">
+  <link rel="stylesheet" href="../style.css">
+  <script src="/analytics.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Booktrace for Android",
+        "url": "https://booktrace.app/android/",
+        "about": { "@id": "https://booktrace.app/#app" }
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://booktrace.app/android/#app",
+        "name": "Booktrace: Bookshelf & TBR",
+        "operatingSystem": "Android 8.0 or later",
+        "applicationCategory": "LifestyleApplication",
+        "url": "https://booktrace.app/android/",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.brianfisher.bookapp.android",
+        "screenshot": "https://booktrace.app/assets/shot-android-widget.webp",
+        "author": { "@type": "Person", "@id": "https://booktrace.app/about/#brian-fisher", "name": "Brian Fisher" }
+      }
+    ]
+  }
+  </script>
 </head>
-<body>
-<main>
-  <div class="top">
-    <img src="../assets/app-icon.png" alt="Booktrace">
-    <div><b>Booktrace</b><br><span style="color:var(--soft)">for Android</span></div>
-  </div>
+<body class="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../" aria-label="Booktrace home">
+        <span class="brand-mark" aria-hidden="true"><img src="../assets/mark.svg" alt=""></span>
+        <span>Booktrace</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="../#bookshelf">Bookshelf</a>
+        <a href="../#widget">Widget</a>
+        <a href="../#tracking">Tracking</a>
+        <a href="./">Android</a>
+        <a href="../best-audiobook-tracker-app/">Compare</a>
+      </nav>
+      <a class="button button-small header-cta" href="https://play.google.com/store/apps/details?id=com.brianfisher.bookapp.android"><span>Google Play</span></a>
+    </div>
+  </header>
 
-  <h1>The Android test is full</h1>
-  <p class="lede">Thank you to everyone who signed up. Booktrace is coming to Google Play for everyone soon.</p>
+  <main id="main">
+    <section class="hero shell">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Now on Google Play</p>
+        <h1>Booktrace for Android. <em>Your shelf, on your home screen.</em></h1>
+        <p class="hero-lede">Booktrace is a book tracking app with a bookshelf you arrange yourself, spines out. On Android you can put that shelf on your home screen as a widget, add books by barcode, cover or spine photo, and track every book you read or listen to.</p>
+        <div class="hero-actions store-buttons">
+          <a class="button button-primary" href="https://play.google.com/store/apps/details?id=com.brianfisher.bookapp.android">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.2.2-.3.6-.3 1v17.6c0 .4.1.8.3 1l9.9-9.8-9.9-9.8Zm10.9 10.8 2.9 2.9-11.7 6.7c-.4.2-.8.3-1.1.2l9.9-9.8Zm0-2L4.6 1.2c.3-.1.7 0 1.1.2l11.7 6.7-2.9 2.9Zm3.9-2.4 3.1 1.8c.9.5.9 1.4 0 1.9l-3.1 1.8-3.1-3 3.1-2.5Z"/></svg>
+            <span><small>Get it on</small>Google Play</span>
+          </a>
+        </div>
+        <p class="trial-note">Android 8.0 or later <span>·</span> No account needed <span>·</span> Subscription or one-time Lifetime purchase</p>
+      </div>
+      <div class="hero-product" aria-label="Booktrace bookshelf widgets on an Android home screen">
+        <div class="orbit orbit-one" aria-hidden="true"></div>
+        <div class="orbit orbit-two" aria-hidden="true"></div>
+        <figure class="shot shot-hero">
+          <img src="../assets/shot-android-widget.webp" width="720" height="1280" alt="Two Booktrace bookshelf widgets on an Android home screen, with real book spines and a bust" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
 
-  <section class="step">
-    <div class="head"><div class="num"><span>✓</span></div><h2>Already joined?</h2></div>
-    <p>If you finished steps 1 and 2 before the test filled up, you're in. Install it from Google Play.</p>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.brianfisher.bookapp.android">Install from Google Play</a>
-    <p class="tip">If you see <b>"We're sorry, the requested URL was not found on this server"</b>, Google hasn't added you yet. Wait 15 minutes and try again.</p>
-  </section>
+    <section class="story shell" id="shelf">
+      <div class="story-copy">
+        <p class="eyebrow amber">Your bookshelf</p>
+        <h2>Move it, stack it, decorate it.</h2>
+        <p>Every book you add stands on a shelf, spine out. Lean books, stack them, turn one to show its cover, drag them into place, or sort by colour or height. Add a plant, a vase or a candlestick, and put your own photo or a theme behind the books.</p>
+        <ul class="clean-list">
+          <li><span>A shelf for each list:</span> your TBR, everything you’ve finished, your whole library, and any collection you make</li>
+          <li><span>The same shelf on your home screen,</span> in any widget size, exactly as you arranged it</li>
+          <li><span>One tap on the widget</span> opens that shelf</li>
+        </ul>
+      </div>
+      <div class="shot-stage">
+        <figure class="shot"><img src="../assets/shot-android-shelf.webp" width="720" height="1280" loading="lazy" alt="Booktrace bookshelf on Android with three shelves of spines, a bust, a cactus and a plant"></figure>
+      </div>
+    </section>
 
-  <p class="stuck">Questions? Email <a href="mailto:brian@booktrace.app?subject=Android%20tester">brian@booktrace.app</a>.</p>
+    <section class="story story-reverse shell" id="scan">
+      <div class="story-copy">
+        <p class="eyebrow mint">Add books in seconds</p>
+        <h2>A barcode, a cover, or a spine.</h2>
+        <p>Search by title, author, narrator or ISBN, scan a barcode, or take a photo of a cover or spine. Booktrace finds the book, and a spine photo becomes that book’s spine on your shelf. Already on Goodreads or Libby? Import the export file and your shelves, ratings, finish dates and formats come along.</p>
+      </div>
+      <div class="shot-stage">
+        <figure class="shot"><img src="../assets/shot-android-scan.webp" width="720" height="1280" loading="lazy" alt="Booktrace add-book screen on Android with search and Barcode, Cover and Spine buttons"></figure>
+      </div>
+    </section>
 
-  <p class="iphone">On an iPhone? <a href="https://apps.apple.com/app/id6800459830">Get Booktrace on the App Store</a>.</p>
-</main>
+    <section class="resource-faq shell" id="faq">
+      <p class="eyebrow amber">Android and iPhone</p>
+      <h2>What’s in Booktrace for Android</h2>
+      <div class="faq-grid">
+        <article><h3>On Android and iPhone</h3><p>The bookshelf and its decorations, your photo behind the books, the bookshelf widget plus Reading, Reading room and Goal widgets, reading and listening sessions (with a notification while one runs), streaks, goals, stats and the calendar of covers, My Wall, collections, notes and quotes, spoiler-aware chat, and Goodreads and Libby import.</p></article>
+        <article><h3>iPhone only, for now</h3><p>Photographing a whole row of spines at once, the flip-through TBR crate and Pick one, the map of where you read, Live Activities and the Dynamic Island, and Siri Shortcuts.</p></article>
+        <article><h3>Is Booktrace free on Android?</h3><p>No. Booktrace needs a weekly or yearly subscription or a one-time Lifetime purchase through Google Play. Some plans include a free trial, and its length is shown before you confirm. You can cancel any time in Google Play.</p></article>
+        <article><h3>Can I move from iPhone to Android?</h3><p>Booktrace has no accounts and keeps your library on your phone, so it doesn’t sync between an iPhone and an Android phone. A Goodreads or Libby export can be imported on either.</p></article>
+      </div>
+      <p style="margin-top:40px"><a class="story-link" href="../">See everything Booktrace does <span aria-hidden="true">→</span></a> &nbsp; <a class="story-link" href="https://apps.apple.com/app/id6800459830">On an iPhone? Get it on the App Store <span aria-hidden="true">→</span></a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="shell footer-inner"><div><a class="brand" href="../"><span class="brand-mark" aria-hidden="true"><img src="../assets/mark.svg" alt=""></span><span>Booktrace</span></a><p>Your books, on a shelf. iPhone and Android.</p></div><nav aria-label="Footer navigation"><a href="../">Home</a><a href="../best-audiobook-tracker-app/">Tracker comparison</a><a href="../about/">About</a><a href="../press/">Press kit</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../support.html">Support</a><a href="mailto:brian@booktrace.app">Contact</a></nav></div></footer>
 </body>
 </html>
