@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#161419">
+  <meta name="theme-color" content="#ffffff">
   <title>Audiobook Tools: Speed, Time &amp; Goals | Booktrace</title>
   <meta name="description" content="Free audiobook tools for playback speed, listening time, daily goals, series planning, credit value, cost per hour, and narrator pace—built for Audible, Libby, Spotify, and more.">
   <meta name="robots" content="index,follow,max-image-preview:large">
@@ -24,7 +24,9 @@
   <meta name="twitter:image" content="https://booktrace.app/assets/og-booktrace.png">
   <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../assets/app-icon.png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="preload" href="/assets/fonts/tiktok-sans-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/tiktok-sans-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css?v=20261207d">
   <script src="/analytics.js" defer></script>
   <script type="application/ld+json">
   {
@@ -68,30 +70,28 @@
   }
   </script>
 </head>
-<body class="home resource-page">
-  <a class="skip-link" href="#main">Skip to tools</a>
-  <header class="site-header">
-    <div class="shell header-inner">
-      <a class="brand" href="../" aria-label="Booktrace home"><span class="brand-mark" aria-hidden="true"><img src="../assets/mark.svg" alt=""></span><span>Booktrace</span></a>
-      <nav class="desktop-nav" aria-label="Primary navigation">
-        <a href="../track-audiobooks-across-apps/">Across apps</a>
-        <a href="../audiobook-speed-calculator/">Speed calculator</a>
-        <a href="../audiobook-journal/">Journal</a>
-      </nav>
-      <a class="button button-small header-cta" href="https://apps.apple.com/app/id6800459830">Download</a>
-    </div>
+<body class="resource-page">
+  <a class="skip" href="#main">Skip to tools</a>
+  <header class="page top">
+    <a class="logo" href="/"><img src="/assets/app-icon.png" alt="" width="34" height="34">Booktrace</a>
+    <nav aria-label="Main">
+      <a href="/iphone/">iPhone</a>
+      <a href="/android/">Android</a>
+      <a href="/about/">About</a>
+    </nav>
+    <a class="cta" href="#get">Get the app</a>
   </header>
 
   <main id="main">
     <section class="resource-hero shell">
       <div class="resource-copy">
         <p class="breadcrumbs"><a href="../">Booktrace</a><span>/</span>Tools</p>
-        <p class="eyebrow mint">Free listening tools</p>
+        
         <h1>Free audiobook tools for listening smarter</h1>
         <p class="resource-lede">Work out your listening time, set a finish-line goal, understand your history, and keep the details that make an audiobook yours.</p>
       </div>
       <div class="resource-feature-copy">
-        <p class="eyebrow amber">Built for real listening</p>
+        
         <h2>From a quick calculation to a lasting record.</h2>
         <p>Use these tools with the runtime and listening habits you already have in Audible, Libby, Spotify, Apple Books, Everand, or another player. Booktrace helps you keep the bigger picture in one place.</p>
       </div>
@@ -100,7 +100,7 @@
     <section class="resource-band">
       <div class="shell resource-article">
         <div class="article-intro">
-          <p class="eyebrow amber">Choose a tool</p>
+          
           <h2>A little more clarity for every hour in your headphones.</h2>
         </div>
         <div class="related-grid">
@@ -169,7 +169,7 @@
     </section>
 
     <section class="resource-faq shell">
-      <p class="eyebrow lilac">About these tools</p>
+      
       <h2>Useful whether you are planning one book or a whole listening life.</h2>
       <div class="faq-grid">
         <article><h3>Do these tools connect to Audible or Libby?</h3><p>No. Enter the runtime or details shown in your audiobook app. The tools work without access to your private account history.</p></article>
@@ -178,12 +178,32 @@
         <article><h3>Can I use Booktrace with multiple audiobook apps?</h3><p>Yes. Booktrace is a companion tracker, so you can keep one listening history across Audible, Libby, Spotify, Apple Books, Everand, and more.</p></article>
       </div>
     </section>
+
+    <section class="get" id="get">
+      <div class="page">
+        <h2>Put your books on a shelf.</h2>
+        <div class="stores">
+          <a class="store" href="https://apps.apple.com/app/id6800459830"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.9c0-2.6 2.1-3.9 2.2-4-1.2-1.8-3.1-2-3.8-2-1.6-.2-3.2 1-4 .9-.8 0-2-1-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.4-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.9 1.4-3-.1 0-2.7-1-2.7-3.7ZM14 5.2c.7-.9 1.2-2.1 1.1-3.2-1.1 0-2.4.7-3.2 1.6-.7.8-1.3 2-1.1 3.1 1.2.1 2.4-.6 3.2-1.5Z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.brianfisher.bookapp.android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.2.2-.3.6-.3 1v17.6c0 .4.1.8.3 1l9.9-9.8-9.9-9.8Zm10.9 10.8 2.9 2.9-11.7 6.7c-.4.2-.8.3-1.1.2l9.9-9.8Zm0-2L4.6 1.2c.3-.1.7 0 1.1.2l11.7 6.7-2.9 2.9Zm3.9-2.4 3.1 1.8c.9.5.9 1.4 0 1.9l-3.1 1.8-3.1-3 3.1-2.5Z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="shell footer-inner">
-      <div><a class="brand" href="../"><span class="brand-mark" aria-hidden="true"><img src="../assets/mark.svg" alt=""></span><span>Booktrace</span></a><p>Your books, on a shelf. iPhone and Android.</p></div>
-      <nav aria-label="Footer navigation"><a href="../audiobook-speed-calculator/">Speed calculator</a><a href="../audiobook-goal-calculator/">Listening goals</a><a href="../audiobook-listening-stats/">Listening stats</a><a href="../audiobook-journal/">Journal</a><a href="../audiobook-narrator-tracker/">Narrators</a><a href="../track-audiobooks-across-apps/">Track across apps</a><a href="../about/">About</a><a href="../support.html">Support</a><a href="../iphone/">Booktrace for iPhone</a><a href="../android/">Booktrace for Android</a></nav>
+  <footer>
+    <div class="page brand"><a class="logo" href="/"><img src="/assets/app-icon.png" alt="" width="34" height="34" loading="lazy">Booktrace</a><p>The book tracker that looks like your bookshelf.</p></div>
+    <div class="page links">
+      <a href="/iphone/">iPhone</a>
+      <a href="/android/">Android</a>
+      <a href="/best-audiobook-tracker-app/">Tracker comparison</a>
+      <a href="/audiobook-length/">Audiobook lengths</a>
+      <a href="/audiobook-tools/">Reading tools</a>
+      <a href="/about/">About</a>
+      <a href="/press/">Press</a>
+      <a href="/support.html">Support</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <span class="made">Made by Brian Fisher</span>
     </div>
   </footer>
 </body>

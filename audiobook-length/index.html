@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#161419">
+  <meta name="theme-color" content="#ffffff">
   <title>How Long Is That Audiobook? Runtimes for Popular Books | Booktrace</title>
   <meta name="description" content="Look up how long 169 popular audiobooks are, from Atomic Habits to War and Peace, with listening time at faster speeds and days to finish at your daily pace.">
   <meta name="robots" content="index,follow,max-image-preview:large">
@@ -24,7 +24,9 @@
   <meta name="twitter:image" content="https://booktrace.app/assets/og-booktrace.png">
   <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../assets/app-icon.png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="preload" href="/assets/fonts/tiktok-sans-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/tiktok-sans-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css?v=20261207d">
   <script src="/analytics.js" defer></script>
   <script type="application/ld+json">
 {
@@ -39,7 +41,7 @@
       "isPartOf": {
         "@id": "https://booktrace.app/#website"
       },
-      "dateModified": "2026-10-15"
+      "dateModified": "2026-12-07"
     },
     {
       "@type": "ItemList",
@@ -1084,36 +1086,34 @@
 }
   </script>
 </head>
-<body class="home resource-page">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="shell header-inner">
-      <a class="brand" href="../" aria-label="Booktrace home"><span class="brand-mark" aria-hidden="true"><img src="../assets/mark.svg" alt=""></span><span>Booktrace</span></a>
-      <nav class="desktop-nav" aria-label="Primary navigation">
-        <a href="../audiobook-length/">Audiobook lengths</a>
-        <a href="../audiobook-speed-calculator/">Speed calculator</a>
-        <a href="../audiobook-tools/">All tools</a>
-      </nav>
-      <a class="button button-small header-cta" href="https://apps.apple.com/app/id6800459830">Download</a>
-    </div>
+<body class="resource-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="page top">
+    <a class="logo" href="/"><img src="/assets/app-icon.png" alt="" width="34" height="34">Booktrace</a>
+    <nav aria-label="Main">
+      <a href="/iphone/">iPhone</a>
+      <a href="/android/">Android</a>
+      <a href="/about/">About</a>
+    </nav>
+    <a class="cta" href="#get">Get the app</a>
   </header>
 
   <main id="main">
     <section class="resource-hero shell">
       <div class="resource-copy">
         <p class="breadcrumbs"><a href="../">Booktrace</a><span>/</span>Audiobook lengths</p>
-        <p class="eyebrow amber">Audiobook runtime lookup</p>
+        
         <h1>How long is that audiobook?</h1>
         <p class="resource-lede">Runtimes for 169 popular audiobooks, with listening time at faster speeds and the number of days to finish at 15 to 120 minutes a day.</p>
         <p class="calculator-supporting-copy">Lengths are approximate and vary slightly by edition. For any book not listed, use the <a href="../audiobook-speed-calculator/">speed calculator</a> or <a href="../audiobook-goal-calculator/">goal calculator</a> with the runtime from your app.</p>
       </div>
     </section>
-    <section class="related-resources shell"><p class="eyebrow mint">Series totals</p><h2>Whole series at once</h2><div class="related-grid">
+    <section class="related-resources shell"><h2>Whole series at once</h2><div class="related-grid">
 <a href="harry-potter-series/"><span>7 books</span><strong>Harry Potter audiobooks</strong><p>About 115 hr 59 min total</p></a>
 <a href="hunger-games-series/"><span>3 books</span><strong>Hunger Games audiobooks</strong><p>About 33 hr 37 min total</p></a>
 <a href="lord-of-the-rings-series/"><span>3 books</span><strong>Lord of the Rings audiobooks</strong><p>About 50 hr total</p></a>
 </div></section>
-    <section class="related-resources shell"><p class="eyebrow mint">Quick listens</p><h2>Under 8 hours</h2><div class="related-grid">
+    <section class="related-resources shell"><h2>Under 8 hours</h2><div class="related-grid">
 <a href="coraline/"><span>fantasy</span><strong>Coraline</strong><p>3 hr &middot; Neil Gaiman</p></a>
 <a href="of-mice-and-men/"><span>classic fiction</span><strong>Of Mice and Men</strong><p>3 hr &middot; John Steinbeck</p></a>
 <a href="alices-adventures-in-wonderland/"><span>classic fiction</span><strong>Alice's Adventures in Wonderland</strong><p>3 hr &middot; Lewis Carroll</p></a>
@@ -1151,7 +1151,7 @@
 <a href="greenlights/"><span>memoir</span><strong>Greenlights</strong><p>7 hr &middot; Matthew McConaughey</p></a>
 <a href="into-the-wild/"><span>nonfiction</span><strong>Into the Wild</strong><p>7 hr &middot; Jon Krakauer</p></a>
 </div></section>
-    <section class="related-resources shell"><p class="eyebrow mint">A week of commutes</p><h2>8 to 12 hours</h2><div class="related-grid">
+    <section class="related-resources shell"><h2>8 to 12 hours</h2><div class="related-grid">
 <a href="foundation/"><span>science fiction</span><strong>Foundation</strong><p>8 hr &middot; Isaac Asimov</p></a>
 <a href="it-ends-with-us/"><span>romance</span><strong>It Ends with Us</strong><p>8 hr &middot; Colleen Hoover</p></a>
 <a href="the-housemaid/"><span>thriller</span><strong>The Housemaid</strong><p>8 hr &middot; Freida McFadden</p></a>
@@ -1203,7 +1203,7 @@
 <a href="lessons-in-chemistry/"><span>historical fiction</span><strong>Lessons in Chemistry</strong><p>11 hr 40 min &middot; Bonnie Garmus</p></a>
 <a href="the-song-of-achilles/"><span>mythological fiction</span><strong>The Song of Achilles</strong><p>11 hr 53 min &middot; Madeline Miller</p></a>
 </div></section>
-    <section class="related-resources shell"><p class="eyebrow mint">A solid listen</p><h2>12 to 20 hours</h2><div class="related-grid">
+    <section class="related-resources shell"><h2>12 to 20 hours</h2><div class="related-grid">
 <a href="dungeon-crawler-carl/"><span>LitRPG</span><strong>Dungeon Crawler Carl</strong><p>12 hr &middot; Matt Dinniman</p></a>
 <a href="the-kite-runner/"><span>literary fiction</span><strong>The Kite Runner</strong><p>12 hr &middot; Khaled Hosseini</p></a>
 <a href="little-fires-everywhere/"><span>literary fiction</span><strong>Little Fires Everywhere</strong><p>12 hr &middot; Celeste Ng</p></a>
@@ -1259,7 +1259,7 @@
 <a href="gone-girl/"><span>thriller</span><strong>Gone Girl</strong><p>19 hr 1 min &middot; Gillian Flynn</p></a>
 <a href="becoming/"><span>memoir</span><strong>Becoming</strong><p>19 hr 3 min &middot; Michelle Obama</p></a>
 </div></section>
-    <section class="related-resources shell"><p class="eyebrow mint">Long hauls</p><h2>20 to 40 hours</h2><div class="related-grid">
+    <section class="related-resources shell"><h2>20 to 40 hours</h2><div class="related-grid">
 <a href="leviathan-wakes/"><span>science fiction</span><strong>Leviathan Wakes</strong><p>20 hr &middot; James S.A. Corey</p></a>
 <a href="thinking-fast-and-slow/"><span>psychology</span><strong>Thinking, Fast and Slow</strong><p>20 hr 2 min &middot; Daniel Kahneman</p></a>
 <a href="harry-potter-and-the-goblet-of-fire/"><span>fantasy</span><strong>Harry Potter and the Goblet of Fire</strong><p>20 hr 22 min &middot; J.K. Rowling</p></a>
@@ -1281,7 +1281,7 @@
 <a href="a-clash-of-kings/"><span>fantasy</span><strong>A Clash of Kings</strong><p>37 hr &middot; George R.R. Martin</p></a>
 <a href="the-brothers-karamazov/"><span>classic fiction</span><strong>The Brothers Karamazov</strong><p>37 hr &middot; Fyodor Dostoevsky</p></a>
 </div></section>
-    <section class="related-resources shell"><p class="eyebrow mint">Epic listens</p><h2>40+ hours</h2><div class="related-grid">
+    <section class="related-resources shell"><h2>40+ hours</h2><div class="related-grid">
 <a href="don-quixote/"><span>classic fiction</span><strong>Don Quixote</strong><p>40 hr &middot; Miguel de Cervantes</p></a>
 <a href="it/"><span>horror</span><strong>It</strong><p>44 hr &middot; Stephen King</p></a>
 <a href="the-way-of-kings/"><span>fantasy</span><strong>The Way of Kings</strong><p>45 hr 29 min &middot; Brandon Sanderson</p></a>
@@ -1294,19 +1294,39 @@
 </div></section>
     <section class="resource-feature shell">
       <div class="resource-feature-copy">
-        <p class="eyebrow lilac">Beyond the runtime</p>
+        
         <h2>Track what you actually listen to.</h2>
         <p>Booktrace is a tracker for iPhone and Android for audiobooks, print books and ebooks. It records sessions, chapters, narrators and speed across every app you listen in, and tracks print and ebooks by page in the same library.</p>
-        <a class="button button-primary resource-cta" href="https://apps.apple.com/app/id6800459830">Try Booktrace free</a>
+        <a class="button button-primary resource-cta" href="https://apps.apple.com/app/id6800459830">Get Booktrace</a>
       </div>
       <div class="resource-phone phone"><img src="../assets/bookshelf.webp" width="1320" height="2868" loading="lazy" alt="Booktrace bookshelf of tracked books and audiobooks"></div>
     </section>
+
+    <section class="get" id="get">
+      <div class="page">
+        <h2>Put your books on a shelf.</h2>
+        <div class="stores">
+          <a class="store" href="https://apps.apple.com/app/id6800459830"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.9c0-2.6 2.1-3.9 2.2-4-1.2-1.8-3.1-2-3.8-2-1.6-.2-3.2 1-4 .9-.8 0-2-1-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.4-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.9 1.4-3-.1 0-2.7-1-2.7-3.7ZM14 5.2c.7-.9 1.2-2.1 1.1-3.2-1.1 0-2.4.7-3.2 1.6-.7.8-1.3 2-1.1 3.1 1.2.1 2.4-.6 3.2-1.5Z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.brianfisher.bookapp.android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.2.2-.3.6-.3 1v17.6c0 .4.1.8.3 1l9.9-9.8-9.9-9.8Zm10.9 10.8 2.9 2.9-11.7 6.7c-.4.2-.8.3-1.1.2l9.9-9.8Zm0-2L4.6 1.2c.3-.1.7 0 1.1.2l11.7 6.7-2.9 2.9Zm3.9-2.4 3.1 1.8c.9.5.9 1.4 0 1.9l-3.1 1.8-3.1-3 3.1-2.5Z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="shell footer-inner">
-      <div><a class="brand" href="../"><span class="brand-mark" aria-hidden="true"><img src="../assets/mark.svg" alt=""></span><span>Booktrace</span></a><p>Your books, on a shelf. iPhone and Android.</p></div>
-      <nav aria-label="Footer navigation"><a href="../audiobook-length/">Audiobook lengths</a><a href="../audiobook-tools/">Audiobook tools</a><a href="../audiobook-goal-calculator/">Listening goals</a><a href="../about/">About</a><a href="../support.html">Support</a><a href="../iphone/">Booktrace for iPhone</a><a href="../android/">Booktrace for Android</a></nav>
+  <footer>
+    <div class="page brand"><a class="logo" href="/"><img src="/assets/app-icon.png" alt="" width="34" height="34" loading="lazy">Booktrace</a><p>The book tracker that looks like your bookshelf.</p></div>
+    <div class="page links">
+      <a href="/iphone/">iPhone</a>
+      <a href="/android/">Android</a>
+      <a href="/best-audiobook-tracker-app/">Tracker comparison</a>
+      <a href="/audiobook-length/">Audiobook lengths</a>
+      <a href="/audiobook-tools/">Reading tools</a>
+      <a href="/about/">About</a>
+      <a href="/press/">Press</a>
+      <a href="/support.html">Support</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <span class="made">Made by Brian Fisher</span>
     </div>
   </footer>
 </body>

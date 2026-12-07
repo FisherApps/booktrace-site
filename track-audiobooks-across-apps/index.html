@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#161419">
+  <meta name="theme-color" content="#ffffff">
   <title>Track Audiobooks Across Audible, Libby & Spotify | Booktrace</title>
   <meta name="description" content="Keep one audiobook history across Audible, Libby, Spotify, Apple Books, Everand, and other listening apps with Booktrace for iPhone.">
   <meta name="robots" content="index,follow,max-image-preview:large">
@@ -25,7 +25,9 @@
   <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../assets/app-icon.png">
   <link rel="preload" href="../assets/home.webp" as="image" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="preload" href="/assets/fonts/tiktok-sans-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/tiktok-sans-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css?v=20261207d">
   <script src="/analytics.js" defer></script>
   <script type="application/ld+json">
   {
@@ -72,23 +74,26 @@
   }
   </script>
 </head>
-<body class="home resource-page across-apps-page">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header"><div class="shell header-inner">
-    <a class="brand" href="../" aria-label="Booktrace home"><span class="brand-mark" aria-hidden="true"><img src="../assets/mark.svg" alt=""></span><span>Booktrace</span></a>
-    <nav class="desktop-nav" aria-label="Primary navigation"><a href="#how-it-works">How it works</a><a href="#what-it-keeps">What it tracks</a><a href="#questions">Questions</a></nav>
-    <a class="button button-small header-cta" href="https://apps.apple.com/app/id6800459830">Download</a>
-  </div></header>
+<body class="resource-page across-apps-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="page top">
+    <a class="logo" href="/"><img src="/assets/app-icon.png" alt="" width="34" height="34">Booktrace</a>
+    <nav aria-label="Main">
+      <a href="/iphone/">iPhone</a>
+      <a href="/android/">Android</a>
+      <a href="/about/">About</a>
+    </nav>
+    <a class="cta" href="#get">Get the app</a>
+  </header>
 
   <main id="main">
     <section class="resource-hero shell across-hero">
       <div class="resource-copy">
         <p class="breadcrumbs"><a href="../">Booktrace</a><span>/</span>Track across apps</p>
-        <p class="eyebrow mint">One listening life</p>
-        <h1>Your audiobooks live in five apps. <em>Your history doesn’t have to.</em></h1>
+        
+        <h1>Your audiobooks live in five apps. Your history doesn’t have to.</h1>
         <p class="resource-lede">Keep one private record of the books you hear through Audible, Libby, Spotify, Apple Books, Everand, or anywhere else—without changing where you listen.</p>
         <a class="button button-primary resource-cta" href="https://apps.apple.com/app/id6800459830">Start one listening history</a>
-        <p class="trial-note">3-day free trial <span>·</span> iPhone &amp; Android <span>·</span> No Booktrace account</p>
       </div>
       <div class="listening-signal" aria-label="Audible, Libby, Spotify, Apple Books, and Everand can all be recorded in one Booktrace listening history">
         <div class="source-stack" aria-hidden="true">
@@ -105,13 +110,13 @@
     </section>
 
     <section class="resource-band"><div class="shell across-promise">
-      <p class="eyebrow amber">Independent by design</p>
+      
       <h2>Your tracker should belong to you—not the store that sold or loaned the book.</h2>
       <p>Listening services are good at remembering what happened inside their own walls. Booktrace keeps the wider story: the library loan, the Spotify listen, the Audible credit, and the book you return to years later.</p>
     </div></section>
 
     <section class="across-steps shell" id="how-it-works">
-      <div class="article-intro"><p class="eyebrow lilac">How it works</p><h2>Keep your player. Add the missing history.</h2></div>
+      <div class="article-intro"><h2>Keep your player. Add the missing history.</h2></div>
       <div class="step-path">
         <article><span>1</span><div><h3>Add the audiobook</h3><p>Search the audiobook catalogue, choose the right edition, and keep its cover, author, narrator, runtime, and chapters together.</p></div></article>
         <article><span>2</span><div><h3>Listen where you already listen</h3><p>Booktrace does not replace Audible, Libby, Spotify, Apple Books, Everand, or your preferred player. Your audio stays there.</p></div></article>
@@ -122,7 +127,7 @@
 
     <section class="across-proof" id="what-it-keeps"><div class="shell story story-reverse">
       <div class="story-copy">
-        <p class="eyebrow mint">The record your player leaves out</p>
+        
         <h2>Not a list of titles. A history of listening.</h2>
         <p>A title alone cannot tell you how a book occupied your life. Booktrace connects every book to the sessions, chapters, pace, narrator, and days that made up the experience.</p>
         <ul class="clean-list">
@@ -139,7 +144,7 @@
     </div></section>
 
     <section class="resource-article shell across-honesty">
-      <div class="article-intro"><p class="eyebrow amber">What “across apps” means</p><h2>No vague promises. No pretend integrations.</h2></div>
+      <div class="article-intro"><h2>No vague promises. No pretend integrations.</h2></div>
       <div class="article-columns">
         <div><h3>Booktrace does not read your accounts</h3><p>There is no sign-in to your Audible, Libby, Spotify, Apple Books, or Everand account. Booktrace does not sync their private histories or claim an automatic sync that those services do not provide. If you export your Libby or Goodreads history, you can import that file.</p><h3>You control the record</h3><p>Add the books and sessions you want to remember. Correct a session, adjust your place, or leave a book unfinished without waiting for another service to decide what counts.</p></div>
         <div><h3>Your library stays on your phone</h3><p>Booktrace requires no Booktrace account and creates no public reading profile. Your library, notes, and listening history stay on your device.</p><h3>The benefit is continuity</h3><p>When a library loan disappears or you change listening services, the record you created remains connected to the rest of your listening life.</p></div>
@@ -147,7 +152,7 @@
     </section>
 
     <section class="resource-faq shell" id="questions">
-      <p class="eyebrow lilac">Questions, answered</p>
+      
       <h2>Before you put every audiobook in one place.</h2>
       <div class="faq-grid">
         <article><h3>Can one app track Audible, Libby, and Spotify audiobooks?</h3><p>Yes. Add books from any listening source to the same Booktrace library, then record their sessions and progress together.</p></article>
@@ -159,16 +164,8 @@
       </div>
     </section>
 
-    <section class="closing shell across-closing">
-      <img class="closing-mark" src="../assets/mark.svg" alt="" aria-hidden="true">
-      <p class="eyebrow mint">One home for every listen</p>
-      <h2>Where you found the audiobook can change.<br><em>What it meant to you stays.</em></h2>
-      <a class="button button-primary" href="https://apps.apple.com/app/id6800459830">Download Booktrace</a>
-      <p class="trial-note">Try every feature free for 3 days.</p>
-    </section>
-
     <section class="related-resources shell">
-      <p class="eyebrow amber">Go deeper</p><h2>Everything behind your listening history</h2>
+      <h2>Everything behind your listening history</h2>
       <div class="related-grid">
         <a href="../"><span>The full app</span><strong>Book tracker for iPhone and Android</strong><p>Audiobooks, print books, and ebooks in one library—every session, page, and chapter.</p></a>
         <a href="../audiobook-listening-stats/"><span>Listening patterns</span><strong>Audiobook statistics</strong><p>See the sessions, days, and books behind your listening time.</p></a>
@@ -178,8 +175,33 @@
         <a href="../best-audiobook-tracker-app/"><span>Buying guide</span><strong>Best audiobook tracker apps</strong><p>Find the right tracker for the way you listen.</p></a>
       </div>
     </section>
+
+    <section class="get" id="get">
+      <div class="page">
+        <h2>Put your books on a shelf.</h2>
+        <div class="stores">
+          <a class="store" href="https://apps.apple.com/app/id6800459830"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.9c0-2.6 2.1-3.9 2.2-4-1.2-1.8-3.1-2-3.8-2-1.6-.2-3.2 1-4 .9-.8 0-2-1-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.4-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.9 1.4-3-.1 0-2.7-1-2.7-3.7ZM14 5.2c.7-.9 1.2-2.1 1.1-3.2-1.1 0-2.4.7-3.2 1.6-.7.8-1.3 2-1.1 3.1 1.2.1 2.4-.6 3.2-1.5Z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.brianfisher.bookapp.android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.2.2-.3.6-.3 1v17.6c0 .4.1.8.3 1l9.9-9.8-9.9-9.8Zm10.9 10.8 2.9 2.9-11.7 6.7c-.4.2-.8.3-1.1.2l9.9-9.8Zm0-2L4.6 1.2c.3-.1.7 0 1.1.2l11.7 6.7-2.9 2.9Zm3.9-2.4 3.1 1.8c.9.5.9 1.4 0 1.9l-3.1 1.8-3.1-3 3.1-2.5Z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer"><div class="shell footer-inner"><div><a class="brand" href="../"><span class="brand-mark" aria-hidden="true"><img src="../assets/mark.svg" alt=""></span><span>Booktrace</span></a><p>Your books, on a shelf. iPhone and Android.</p></div><nav aria-label="Footer navigation"><a href="../audiobook-tools/">Audiobook tools</a><a href="../audiobook-speed-calculator/">Speed calculator</a><a href="../audiobook-listening-stats/">Listening stats</a><a href="../audiobook-journal/">Journal</a><a href="../privacy.html">Privacy</a><a href="../support.html">Support</a><a href="../iphone/">Booktrace for iPhone</a><a href="../android/">Booktrace for Android</a></nav></div></footer>
+  <footer>
+    <div class="page brand"><a class="logo" href="/"><img src="/assets/app-icon.png" alt="" width="34" height="34" loading="lazy">Booktrace</a><p>The book tracker that looks like your bookshelf.</p></div>
+    <div class="page links">
+      <a href="/iphone/">iPhone</a>
+      <a href="/android/">Android</a>
+      <a href="/best-audiobook-tracker-app/">Tracker comparison</a>
+      <a href="/audiobook-length/">Audiobook lengths</a>
+      <a href="/audiobook-tools/">Reading tools</a>
+      <a href="/about/">About</a>
+      <a href="/press/">Press</a>
+      <a href="/support.html">Support</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <span class="made">Made by Brian Fisher</span>
+    </div>
+  </footer>
 </body>
 </html>

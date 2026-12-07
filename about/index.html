@@ -3,21 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#161419">
-  <title>About Booktrace | Built for Readers and Audiobook Listeners</title>
-  <meta name="description" content="Why Booktrace exists, how it tracks print books, ebooks, and audiobooks in one library, and how it keeps your reading history private.">
+  <meta name="theme-color" content="#ffffff">
+  <title>About Booktrace | A Book Tracker Made by One Person</title>
+  <meta name="description" content="Booktrace is a book tracker for iPhone and Android where your books sit on a shelf you arrange. Made by Brian Fisher, with no accounts and no social feed.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://booktrace.app/about/">
   <meta property="og:site_name" content="Booktrace">
   <meta property="og:title" content="About Booktrace">
-  <meta property="og:description" content="An independent app for iPhone and Android for tracking every book you read or listen to.">
+  <meta property="og:description" content="A book tracker for iPhone and Android where your books sit on a shelf you arrange. Made by Brian Fisher.">
   <meta property="og:url" content="https://booktrace.app/about/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://booktrace.app/assets/og-booktrace.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../assets/app-icon.png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="preload" href="/assets/fonts/tiktok-sans-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/tiktok-sans-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css?v=20261207d">
   <script src="/analytics.js" defer></script>
   <script type="application/ld+json">
   {
@@ -78,53 +80,68 @@
   }
   </script>
 </head>
-<body class="home resource-page about-page">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header"><div class="shell header-inner">
-    <a class="brand" href="../" aria-label="Booktrace home"><span class="brand-mark" aria-hidden="true"><img src="../assets/mark.svg" alt=""></span><span>Booktrace</span></a>
-    <nav class="desktop-nav" aria-label="Primary navigation"><a href="#why">Why it exists</a><a href="#principles">Principles</a><a href="../press/">Press kit</a><a href="../support.html">Support</a></nav>
-    <a class="button button-small header-cta" href="https://apps.apple.com/app/id6800459830">Download</a>
-  </div></header>
+<body class="resource-page about-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="page top">
+    <a class="logo" href="/"><img src="/assets/app-icon.png" alt="" width="34" height="34">Booktrace</a>
+    <nav aria-label="Main">
+      <a href="/iphone/">iPhone</a>
+      <a href="/android/">Android</a>
+      <a href="/about/">About</a>
+    </nav>
+    <a class="cta" href="#get">Get the app</a>
+  </header>
   <main id="main">
-    <section class="about-hero shell">
-      <div><p class="breadcrumbs"><a href="../">Booktrace</a><span>/</span><span>About</span></p><p class="eyebrow amber">Why Booktrace exists</p><h1>Every book deserves to be counted properly.</h1><p class="resource-lede">Booktrace is an independent app for iPhone and Android built around a simple idea: a paperback, an ebook, and an audiobook are all reading, but each moves differently. Pages for print and ebooks. Hours, chapters, voices, and speeds for audio. One library for all of it.</p></div>
-      <div class="about-signal" aria-label="Booktrace keeps the parts other trackers leave out"><span><i></i><i></i><i></i></span><p>Pages</p><p>Hours</p><p>Chapters</p><p>Narrators</p></div>
+    <section class="page about-intro">
+      <div class="copy">
+        <p class="breadcrumbs"><a href="/">Booktrace</a><span>/</span><span>About</span></p>
+        <h1>About Booktrace</h1>
+        <p class="lede">Booktrace is a book tracker where your books sit on a shelf that looks like a real one. I’m Brian Fisher, and I make it on my own.</p>
+      </div>
+      <img class="about-photo" src="/assets/brian-480.jpg" width="480" height="480" alt="Brian Fisher, who makes Booktrace">
     </section>
-    <section class="about-origin" id="why"><div class="shell about-origin-grid"><p class="eyebrow mint">The missing record</p><div><h2>Your books live everywhere. Booktrace remembers all of them.</h2><p>A reading life moves between a paperback on the nightstand, an ebook in Kindle or Libby, and an audiobook in Audible, Spotify, or Apple Books. Each app can show what is happening inside itself. Booktrace exists to give the reader one lasting record across all of them.</p><p>It does not replace those apps or quietly pull data from their accounts. You choose what to record: the book, page, chapter, narrator, session, note, rating, or shelf that matters—or bring a Goodreads or Libby export in one import.</p></div></div></section>
-    <section class="about-principles shell" id="principles"><div class="article-intro"><p class="eyebrow lilac">Product principles</p><h2>The decisions behind the app.</h2></div><div class="principle-list">
-      <article><strong>Every format is real reading.</strong><p>A paperback, an ebook, and an audiobook all count. For audio, the narrator, performance, playback speed, and time spent listening belong in the record too.</p></article>
-      <article><strong>Private should be the default.</strong><p>There is no Booktrace account or public profile. The library, history, notes, and ratings stay on the phone.</p></article>
-      <article><strong>Progress should mean something.</strong><p>A percentage alone is not enough. Booktrace keeps the page you are on and pages left for print and ebooks, and the chapter, published runtime, personal pace, and time remaining for audiobooks.</p></article>
-      <article><strong>The record should feel worth keeping.</strong><p>Covers, sessions, calendars, stats, narrators, notes, and shelves turn a list of finished titles into a reading history.</p></article>
-    </div></section>
-    <section class="resource-article shell">
-      <div class="article-intro"><p class="eyebrow mint">A companion, not another reader or player</p><h2>What Booktrace keeps—and what it leaves alone.</h2></div>
-      <div class="article-columns">
-        <div>
-          <h3>Keep the parts an app forgets</h3>
-          <p>Booktrace is for the durable record around a book: the page or chapter where you stopped, the time it took, the narrator who made a performance memorable, the speed you actually used, the sessions that got you there, and the notes or rating you want to keep.</p>
-          <h3>Read or listen wherever the book lives</h3>
-          <p>People move between print, Kindle, Apple Books, Libby, Audible, Spotify, Everand, and the library. Booktrace does not ask you to replace any of them or pretend to sync private histories it cannot access.</p>
-        </div>
-        <div>
-          <h3>Choose what becomes part of your history</h3>
-          <p>Add a book, choose its format, record a live session, or log one afterward. You decide which pages, chapters, times, notes, quotes, ratings, shelves, and finished books are worth preserving.</p>
-          <h3>Privacy is part of the product</h3>
-          <p>There is no Booktrace account and no public reading profile. Your library and reading history stay on your phone. AI discussion is optional and clearly disclosed when the conversation and current position are sent to an AI provider.</p>
+
+    <section class="page doc about-body">
+      <h2>What it does</h2>
+      <p>You add your books by scanning a barcode, taking a photo of the cover or spine, or searching. Each one goes on a shelf, spine out, and you arrange the shelves however you like. Any shelf can go on your home screen as a widget.</p>
+      <p>When you read, you can time the session or just update your page afterwards. Print books and ebooks are tracked by page and audiobooks by the minute, and all of it adds up to your streak, your goals and a calendar of what you read each day.</p>
+
+      <h2>What it doesn’t do</h2>
+      <p>There’s no account to make, no public profile and no social feed. Your library stays on your phone. The optional chat about a book is the one feature that sends anything out: when you use it, the conversation and how far you are in the book go to an AI provider so it can answer without spoilers.</p>
+      <p>Booktrace doesn’t play audiobooks or sell books. Keep reading and listening wherever you already do.</p>
+
+      <h2>Where it runs</h2>
+      <p>On iPhone and iPad from the App Store, and on Android from Google Play. A few features are iPhone-only for now; <a href="/android/">the Android page</a> lists them.</p>
+
+      <h2>Get in touch</h2>
+      <p>Ideas, bugs and press questions all come to me at <a href="mailto:brian@booktrace.app">brian@booktrace.app</a>. Screenshots and logos are in the <a href="/press/">press kit</a>.</p>
+    </section>
+
+    <section class="get" id="get">
+      <div class="page">
+        <h2>Put your books on a shelf.</h2>
+        <div class="stores">
+          <a class="store" href="https://apps.apple.com/app/id6800459830"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.9c0-2.6 2.1-3.9 2.2-4-1.2-1.8-3.1-2-3.8-2-1.6-.2-3.2 1-4 .9-.8 0-2-1-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.4-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.9 1.4-3-.1 0-2.7-1-2.7-3.7ZM14 5.2c.7-.9 1.2-2.1 1.1-3.2-1.1 0-2.4.7-3.2 1.6-.7.8-1.3 2-1.1 3.1 1.2.1 2.4-.6 3.2-1.5Z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.brianfisher.bookapp.android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.2.2-.3.6-.3 1v17.6c0 .4.1.8.3 1l9.9-9.8-9.9-9.8Zm10.9 10.8 2.9 2.9-11.7 6.7c-.4.2-.8.3-1.1.2l9.9-9.8Zm0-2L4.6 1.2c.3-.1.7 0 1.1.2l11.7 6.7-2.9 2.9Zm3.9-2.4 3.1 1.8c.9.5.9 1.4 0 1.9l-3.1 1.8-3.1-3 3.1-2.5Z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
         </div>
       </div>
     </section>
-    <section class="resource-faq shell">
-      <p class="eyebrow amber">Questions about Booktrace</p><h2>A few straightforward answers.</h2>
-      <div class="faq-grid">
-        <article><h3>What is Booktrace?</h3><p>Booktrace is a book tracker for iPhone and Android that works for print books, ebooks, and audiobooks. Print and ebooks track by page; audiobooks by chapter, narrator, and speed. Sessions, notes, ratings, shelves, goals, and stats cover every format.</p></article>
-        <article><h3>Does it replace my ebook app or audiobook player?</h3><p>No. Keep reading on paper, in Kindle, Apple Books, or Libby, and keep listening in Audible, Spotify, Everand, or another player. Booktrace keeps the history around all of it.</p></article>
-        <article><h3>Do I need a Booktrace account?</h3><p>No. Your library, sessions, notes, and ratings stay on your phone. Optional AI discussion is the only feature that sends conversation context to an outside provider.</p></article>
-      </div>
-    </section>
-    <section class="about-maker"><div class="shell about-maker-grid"><div><p class="eyebrow amber">Independent by design</p><h2>Built by Brian Fisher.</h2></div><div><p>Brian is the founder and developer of Booktrace. Product questions, press requests, and support all reach the person building the app.</p><a class="button button-primary" href="mailto:brian@booktrace.app">Email Brian</a></div></div></section>
-    <section class="closing shell"><img class="closing-mark" src="../assets/mark.svg" alt="" aria-hidden="true"><p class="eyebrow mint">Booktrace for iPhone</p><h2>Keep the story of how you <em>read.</em></h2><a class="button button-primary" href="https://apps.apple.com/app/id6800459830">Download on the App Store</a></section>
   </main>
-  <footer class="site-footer"><div class="shell footer-inner"><div><a class="brand" href="../"><span class="brand-mark" aria-hidden="true"><img src="../assets/mark.svg" alt=""></span><span>Booktrace</span></a><p>Your books, on a shelf. iPhone and Android.</p></div><nav aria-label="Footer navigation"><a href="../audiobook-tools/">Audiobook tools</a><a href="../">Home</a><a href="../press/">Press kit</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../support.html">Support</a><a href="../iphone/">Booktrace for iPhone</a><a href="../android/">Booktrace for Android</a></nav></div></footer>
+  <footer>
+    <div class="page brand"><a class="logo" href="/"><img src="/assets/app-icon.png" alt="" width="34" height="34" loading="lazy">Booktrace</a><p>The book tracker that looks like your bookshelf.</p></div>
+    <div class="page links">
+      <a href="/iphone/">iPhone</a>
+      <a href="/android/">Android</a>
+      <a href="/best-audiobook-tracker-app/">Tracker comparison</a>
+      <a href="/audiobook-length/">Audiobook lengths</a>
+      <a href="/audiobook-tools/">Reading tools</a>
+      <a href="/about/">About</a>
+      <a href="/press/">Press</a>
+      <a href="/support.html">Support</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <span class="made">Made by Brian Fisher</span>
+    </div>
+  </footer>
 </body>
 </html>

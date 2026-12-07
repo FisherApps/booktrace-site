@@ -2,6 +2,7 @@
 import { mkdir, writeFile, readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { books as raw, slugify } from "./books.mjs";
+import { restyle } from "./chrome.mjs";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const SITE = "https://booktrace.app";
@@ -211,7 +212,7 @@ function bookPage(b) {
       <div class="resource-feature-copy">
         <p class="eyebrow lilac">Track it as you listen</p>
         <h2>Know exactly how far along you are.</h2>
-        <p>Booktrace is an iPhone book and audiobook tracker. It logs your sessions, chapters, narrator and playback speed, so you can see real progress through ${esc(b.title)} and how many hours remain, whichever app you listen in. Reading it in print or as an ebook instead? Booktrace tracks that by page, in the same library.</p>
+        <p>Booktrace is a book and audiobook tracker for iPhone and Android. It logs your sessions, chapters, narrator and playback speed, so you can see real progress through ${esc(b.title)} and how many hours remain, whichever app you listen in. Reading it in print or as an ebook instead? Booktrace tracks that by page, in the same library.</p>
         <ul class="clean-list">
           <li><span>Time remaining</span> at your own speed</li>
           <li><span>Sessions and chapters</span> logged as you listen</li>
@@ -280,7 +281,7 @@ ${sections}
       <div class="resource-feature-copy">
         <p class="eyebrow lilac">Beyond the runtime</p>
         <h2>Track what you actually listen to.</h2>
-        <p>Booktrace is an iPhone tracker for audiobooks, print books and ebooks. It records sessions, chapters, narrators and speed across every app you listen in, and tracks print and ebooks by page in the same library.</p>
+        <p>Booktrace is a tracker for iPhone and Android for audiobooks, print books and ebooks. It records sessions, chapters, narrators and speed across every app you listen in, and tracks print and ebooks by page in the same library.</p>
         <a class="button button-primary resource-cta" href="${APP}">Try Booktrace free</a>
       </div>
       <div class="resource-phone phone"><img src="${depth}assets/bookshelf.webp" width="1320" height="2868" loading="lazy" alt="Booktrace bookshelf of tracked books and audiobooks"></div>
@@ -290,10 +291,10 @@ ${sections}
 }
 
 await mkdir(`${root}audiobook-length`, { recursive: true });
-await writeFile(`${root}audiobook-length/index.html`, hubPage());
+await writeFile(`${root}audiobook-length/index.html`, restyle(hubPage()));
 for (const b of books) {
   await mkdir(`${root}audiobook-length/${b.slug}`, { recursive: true });
-  await writeFile(`${root}audiobook-length/${b.slug}/index.html`, bookPage(b));
+  await writeFile(`${root}audiobook-length/${b.slug}/index.html`, restyle(bookPage(b)));
 }
 
 
@@ -370,7 +371,7 @@ ${faqs.map(([q, a]) => `        <article><h3>${esc(q)}</h3><p>${esc(a)}</p></art
 }
 for (const sp of seriesPages) {
   await mkdir(`${root}audiobook-length/${sp.slug}`, { recursive: true });
-  await writeFile(`${root}audiobook-length/${sp.slug}/index.html`, seriesPage(sp));
+  await writeFile(`${root}audiobook-length/${sp.slug}/index.html`, restyle(seriesPage(sp)));
 }
 
 // Sitemap: replace any previous generated block

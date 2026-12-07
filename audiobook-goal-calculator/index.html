@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#161419">
+  <meta name="theme-color" content="#ffffff">
   <title>Audiobook Time Calculator | Daily Listening Goal | Booktrace</title>
   <meta name="description" content="Use this audiobook time calculator to find the listening minutes per day needed to finish an audiobook. Adjust for playback speed and days remaining.">
   <meta name="robots" content="index,follow,max-image-preview:large">
@@ -21,7 +21,9 @@
   <meta name="twitter:image" content="https://booktrace.app/assets/og-booktrace.png">
   <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../assets/app-icon.png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="preload" href="/assets/fonts/tiktok-sans-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/tiktok-sans-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css?v=20261207d">
   <script src="/analytics.js" defer></script>
   <script type="application/ld+json">
   {
@@ -59,35 +61,64 @@
   }
   </script>
 </head>
-<body class="home resource-page goal-calculator-page">
-  <a class="skip-link" href="#main">Skip to calculator</a>
-  <header class="site-header"><div class="shell header-inner">
-    <a class="brand" href="../" aria-label="Booktrace home"><span class="brand-mark" aria-hidden="true"><img src="../assets/mark.svg" alt=""></span><span>Booktrace</span></a>
-    <nav class="desktop-nav" aria-label="Primary navigation"><a href="../audiobook-speed-calculator/">Speed calculator</a><a href="../audiobook-listening-stats/">Listening stats</a><a href="../track-audiobooks-across-apps/">Across apps</a></nav>
-    <a class="button button-small header-cta" href="https://apps.apple.com/app/id6800459830">Download</a>
-  </div></header>
+<body class="resource-page goal-calculator-page">
+  <a class="skip" href="#main">Skip to calculator</a>
+  <header class="page top">
+    <a class="logo" href="/"><img src="/assets/app-icon.png" alt="" width="34" height="34">Booktrace</a>
+    <nav aria-label="Main">
+      <a href="/iphone/">iPhone</a>
+      <a href="/android/">Android</a>
+      <a href="/about/">About</a>
+    </nav>
+    <a class="cta" href="#get">Get the app</a>
+  </header>
   <main id="main">
     <section class="resource-hero shell goal-hero">
-      <div class="resource-copy"><p class="breadcrumbs"><a href="../">Booktrace</a><span>/</span>Goal calculator</p><p class="eyebrow lilac">Free listening tool</p><h1>How much should I listen each day?</h1><p class="resource-lede">Enter the audiobook time you have left, your playback speed, and how many days you have. Get a daily goal that fits the way you actually listen.</p><p class="calculator-supporting-copy">This audiobook time calculator turns your remaining runtime into a daily listening goal. It works with runtimes from Audible, Libby, Spotify, Apple Books, or another audiobook app.</p></div>
+      <div class="resource-copy"><p class="breadcrumbs"><a href="../">Booktrace</a><span>/</span>Goal calculator</p><h1>How much should I listen each day?</h1><p class="resource-lede">Enter the audiobook time you have left, your playback speed, and how many days you have. Get a daily goal that fits the way you actually listen.</p><p class="calculator-supporting-copy">This audiobook time calculator turns your remaining runtime into a daily listening goal. It works with runtimes from Audible, Libby, Spotify, Apple Books, or another audiobook app.</p></div>
       <form class="calculator-card goal-card" id="goal-calculator">
         <fieldset><legend>Audiobook time remaining</legend><div class="duration-inputs"><label><span>Hours</span><input id="goal-hours" type="number" inputmode="numeric" min="0" max="999" value="14"></label><label><span>Minutes</span><input id="goal-minutes" type="number" inputmode="numeric" min="0" max="59" value="0"></label></div></fieldset>
         <div class="goal-options"><label><span>Playback speed</span><span class="speed-input"><input id="goal-speed" type="number" inputmode="decimal" min="0.5" max="4" step="0.05" value="1.5"><b>×</b></span></label><label><span>Days to finish</span><input id="goal-days" type="number" inputmode="numeric" min="1" max="365" value="14"></label></div>
         <div class="calculation-result goal-result" aria-live="polite"><p>Listen each day</p><output id="daily-goal" for="goal-hours goal-minutes goal-speed goal-days">40 min</output><span id="goal-summary">9h 20m of listening across 14 days</span></div>
       </form>
     </section>
-    <section class="resource-band"><div class="shell resource-grid"><article class="resource-prose"><p class="eyebrow mint">A goal based on your time</p><h2>Remaining runtime ÷ speed ÷ days</h2><p>A 14-hour audiobook at 1.5× takes 9 hours and 20 minutes of actual listening. Spread across 14 days, that is 40 minutes per day.</p><p>This is a planning number, not a streak requirement. Missing one day only means the remaining time gets divided across the days that are left.</p></article><div class="goal-rhythm" aria-label="Fourteen day listening plan"><span style="--h:54%"></span><span style="--h:70%"></span><span style="--h:42%"></span><span style="--h:82%"></span><span style="--h:60%"></span><span style="--h:74%"></span><span style="--h:48%"></span><span style="--h:68%"></span><span style="--h:88%"></span><span style="--h:57%"></span><span style="--h:77%"></span><span style="--h:51%"></span><span style="--h:72%"></span><span style="--h:94%"></span></div></div></section>
-    <section class="resource-feature shell"><div class="resource-feature-copy"><p class="eyebrow amber">Keep the goal with the book</p><h2>Let the plan change as you listen.</h2><p>Booktrace keeps goals beside the audiobook’s chapter, speed, time remaining, and sessions. Your progress updates the story instead of leaving you with a disconnected calendar reminder.</p><ul class="clean-list"><li><span>Time remaining</span> at your playback speed</li><li><span>Listening sessions</span> against the goal</li><li><span>Flexible finish plans</span> that reflect progress</li></ul><a class="button button-primary resource-cta" href="https://apps.apple.com/app/id6800459830">Try Booktrace free</a></div><div class="resource-phone phone"><img src="../assets/home.webp" width="1320" height="2868" loading="lazy" alt="Booktrace home screen showing audiobook progress and listening goals"></div></section>
-    <section class="resource-faq shell"><p class="eyebrow lilac">Planning questions</p><h2>A realistic finish line</h2><div class="faq-grid"><article><h3>How do I calculate daily audiobook time?</h3><p>Divide the remaining runtime by your speed, then divide that listening time by the number of days available.</p></article><article><h3>Is this an audiobook length calculator?</h3><p>Yes. Enter the published audiobook length or time remaining, then add your playback speed and deadline to turn it into a daily listening plan.</p></article><article><h3>Should I use published or adjusted time?</h3><p>Use speed-adjusted time for the daily schedule. Keep published runtime separately as the audiobook’s full length.</p></article><article><h3>What if my speed changes?</h3><p>Recalculate with the new speed. Faster playback lowers the daily minutes; slower playback raises them.</p></article><article><h3>What if I miss a day?</h3><p>Enter the new number of remaining days. The calculator will spread the remaining listening time across them.</p></article></div></section>
+    <section class="resource-band"><div class="shell resource-grid"><article class="resource-prose"><h2>Remaining runtime ÷ speed ÷ days</h2><p>A 14-hour audiobook at 1.5× takes 9 hours and 20 minutes of actual listening. Spread across 14 days, that is 40 minutes per day.</p><p>This is a planning number, not a streak requirement. Missing one day only means the remaining time gets divided across the days that are left.</p></article><div class="goal-rhythm" aria-label="Fourteen day listening plan"><span style="--h:54%"></span><span style="--h:70%"></span><span style="--h:42%"></span><span style="--h:82%"></span><span style="--h:60%"></span><span style="--h:74%"></span><span style="--h:48%"></span><span style="--h:68%"></span><span style="--h:88%"></span><span style="--h:57%"></span><span style="--h:77%"></span><span style="--h:51%"></span><span style="--h:72%"></span><span style="--h:94%"></span></div></div></section>
+    <section class="resource-feature shell"><div class="resource-feature-copy"><h2>Let the plan change as you listen.</h2><p>Booktrace keeps goals beside the audiobook’s chapter, speed, time remaining, and sessions. Your progress updates the story instead of leaving you with a disconnected calendar reminder.</p><ul class="clean-list"><li><span>Time remaining</span> at your playback speed</li><li><span>Listening sessions</span> against the goal</li><li><span>Flexible finish plans</span> that reflect progress</li></ul><a class="button button-primary resource-cta" href="https://apps.apple.com/app/id6800459830">Get Booktrace</a></div><div class="resource-phone phone"><img src="../assets/home.webp" width="1320" height="2868" loading="lazy" alt="Booktrace home screen showing audiobook progress and listening goals"></div></section>
+    <section class="resource-faq shell"><h2>A realistic finish line</h2><div class="faq-grid"><article><h3>How do I calculate daily audiobook time?</h3><p>Divide the remaining runtime by your speed, then divide that listening time by the number of days available.</p></article><article><h3>Is this an audiobook length calculator?</h3><p>Yes. Enter the published audiobook length or time remaining, then add your playback speed and deadline to turn it into a daily listening plan.</p></article><article><h3>Should I use published or adjusted time?</h3><p>Use speed-adjusted time for the daily schedule. Keep published runtime separately as the audiobook’s full length.</p></article><article><h3>What if my speed changes?</h3><p>Recalculate with the new speed. Faster playback lowers the daily minutes; slower playback raises them.</p></article><article><h3>What if I miss a day?</h3><p>Enter the new number of remaining days. The calculator will spread the remaining listening time across them.</p></article></div></section>
     <section class="embed-offer">
       <div class="shell embed-offer-grid">
-        <div><p class="eyebrow mint">Free for other websites</p><h2>Put this calculator on your own page.</h2><p>Book bloggers, audiobook clubs, libraries, reading challenges, and book-club sites can embed the goal calculator at no cost. It stays responsive and does not load Booktrace analytics inside the embed.</p><p class="embed-note">The snippet includes a short credit line below the calculator. Please keep it — it is the only thing we ask in return. You are welcome to restyle it to match your site.</p></div>
+        <div><h2>Put this calculator on your own page.</h2><p>Book bloggers, audiobook clubs, libraries, reading challenges, and book-club sites can embed the goal calculator at no cost. It stays responsive and does not load Booktrace analytics inside the embed.</p><p class="embed-note">The snippet includes a short credit line below the calculator. Please keep it — it is the only thing we ask in return. You are welcome to restyle it to match your site.</p></div>
         <div class="embed-code-card"><label for="embed-code">Copy and paste this HTML</label><textarea id="embed-code" readonly rows="7">&lt;iframe src=&quot;https://booktrace.app/audiobook-goal-calculator/embed/&quot; title=&quot;Audiobook listening goal calculator by Booktrace&quot; width=&quot;100%&quot; height=&quot;500&quot; style=&quot;border:0;max-width:700px&quot; loading=&quot;lazy&quot;&gt;&lt;/iframe&gt;
-&lt;p style=&quot;max-width:700px;margin:8px 0 0;font:14px/1.45 system-ui,sans-serif&quot;&gt;Audiobook goal calculator by &lt;a href=&quot;https://booktrace.app/audiobook-goal-calculator/&quot;&gt;Booktrace&lt;/a&gt;&lt;/p&gt;</textarea><button class="button button-primary" id="copy-embed-code" type="button">Copy embed code</button><a href="embed/" target="_blank" rel="noopener">Preview the embeddable calculator ↗</a></div>
+&lt;p style=&quot;max-width:700px;margin:8px 0 0;font:14px/1.45 system-ui,sans-serif&quot;&gt;Audiobook goal calculator by &lt;a href=&quot;https://booktrace.app/audiobook-goal-calculator/&quot;&gt;Booktrace&lt;/a&gt;&lt;/p&gt;</textarea><button class="button button-primary" id="copy-embed-code" type="button">Copy embed code</button><a href="embed/" target="_blank" rel="noopener">Preview the embeddable calculator</a></div>
       </div>
     </section>
-    <section class="related-resources shell"><p class="eyebrow mint">More listening tools</p><h2>Keep planning without a spreadsheet.</h2><div class="related-grid"><a href="../audiobook-speed-calculator/"><span>Free calculator</span><strong>Listening time at any speed</strong><p>See actual listening time and time saved.</p></a><a href="../audiobook-listening-stats/"><span>Listening history</span><strong>Stats and cover calendar</strong><p>See the time and stories behind every month.</p></a><a href="../audiobook-journal/"><span>Private record</span><strong>Audiobook journal</strong><p>Keep sessions, notes, quotes, and ratings together.</p></a></div></section>
+    <section class="related-resources shell"><h2>Keep planning without a spreadsheet.</h2><div class="related-grid"><a href="../audiobook-speed-calculator/"><span>Free calculator</span><strong>Listening time at any speed</strong><p>See actual listening time and time saved.</p></a><a href="../audiobook-listening-stats/"><span>Listening history</span><strong>Stats and cover calendar</strong><p>See the time and stories behind every month.</p></a><a href="../audiobook-journal/"><span>Private record</span><strong>Audiobook journal</strong><p>Keep sessions, notes, quotes, and ratings together.</p></a></div></section>
+
+    <section class="get" id="get">
+      <div class="page">
+        <h2>Put your books on a shelf.</h2>
+        <div class="stores">
+          <a class="store" href="https://apps.apple.com/app/id6800459830"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.9c0-2.6 2.1-3.9 2.2-4-1.2-1.8-3.1-2-3.8-2-1.6-.2-3.2 1-4 .9-.8 0-2-1-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.4-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.9 1.4-3-.1 0-2.7-1-2.7-3.7ZM14 5.2c.7-.9 1.2-2.1 1.1-3.2-1.1 0-2.4.7-3.2 1.6-.7.8-1.3 2-1.1 3.1 1.2.1 2.4-.6 3.2-1.5Z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.brianfisher.bookapp.android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.2.2-.3.6-.3 1v17.6c0 .4.1.8.3 1l9.9-9.8-9.9-9.8Zm10.9 10.8 2.9 2.9-11.7 6.7c-.4.2-.8.3-1.1.2l9.9-9.8Zm0-2L4.6 1.2c.3-.1.7 0 1.1.2l11.7 6.7-2.9 2.9Zm3.9-2.4 3.1 1.8c.9.5.9 1.4 0 1.9l-3.1 1.8-3.1-3 3.1-2.5Z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer"><div class="shell footer-inner"><div><a class="brand" href="../"><span class="brand-mark" aria-hidden="true"><img src="../assets/mark.svg" alt=""></span><span>Booktrace</span></a><p>Your books, on a shelf. iPhone and Android.</p></div><nav aria-label="Footer navigation"><a href="../audiobook-tools/">Audiobook tools</a><a href="../audiobook-speed-calculator/">Speed calculator</a><a href="../about/">About</a><a href="../privacy.html">Privacy</a><a href="../support.html">Support</a><a href="../iphone/">Booktrace for iPhone</a><a href="../android/">Booktrace for Android</a></nav></div></footer>
+  <footer>
+    <div class="page brand"><a class="logo" href="/"><img src="/assets/app-icon.png" alt="" width="34" height="34" loading="lazy">Booktrace</a><p>The book tracker that looks like your bookshelf.</p></div>
+    <div class="page links">
+      <a href="/iphone/">iPhone</a>
+      <a href="/android/">Android</a>
+      <a href="/best-audiobook-tracker-app/">Tracker comparison</a>
+      <a href="/audiobook-length/">Audiobook lengths</a>
+      <a href="/audiobook-tools/">Reading tools</a>
+      <a href="/about/">About</a>
+      <a href="/press/">Press</a>
+      <a href="/support.html">Support</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <span class="made">Made by Brian Fisher</span>
+    </div>
+  </footer>
   <script src="calculator.js" defer></script>
   <script src="/embed-code.js" defer></script>
 </body>
