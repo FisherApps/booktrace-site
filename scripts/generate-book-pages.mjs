@@ -84,14 +84,14 @@ const head = ({ title, desc, path, ogTitle, ld, crumbs, depth }) => `<!doctype h
   <meta property="og:description" content="${esc(desc)}">
   <meta property="og:url" content="${SITE}${path}">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="${SITE}/assets/og-booktrace.png">
+  <meta property="og:image" content="${SITE}/assets/og-booktrace-2026.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Booktrace audiobook tools">
+  <meta property="og:image:alt" content="Booktrace, the book tracker that looks like your bookshelf">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${esc(ogTitle || title)}">
   <meta name="twitter:description" content="${esc(desc)}">
-  <meta name="twitter:image" content="${SITE}/assets/og-booktrace.png">
+  <meta name="twitter:image" content="${SITE}/assets/og-booktrace-2026.jpg">
   <link rel="icon" href="${depth}assets/mark.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="${depth}assets/app-icon.png">
   <link rel="stylesheet" href="${depth}style.css">
