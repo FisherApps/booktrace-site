@@ -7,7 +7,8 @@ import { join, relative } from "node:path";
 import { restyle } from "./chrome.mjs";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
-const SKIP = [/^get\//, /^google[0-9a-f]+\.html$/, /\/embed\//, /^node_modules\//, /^\.git\//];
+// Pages on the Dec 2026 brand.css design are hand-built and must not be restyled back to site.css.
+const SKIP = [/^get\//, /^index\.html$/, /^iphone\//, /^android\//, /^about\//, /^google[0-9a-f]+\.html$/, /\/embed\//, /^node_modules\//, /^\.git\//];
 
 async function* walk(dir) {
   for (const e of await readdir(dir, { withFileTypes: true })) {

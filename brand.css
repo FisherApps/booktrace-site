@@ -142,3 +142,45 @@ footer .links a{text-decoration:none}footer .links a:hover{color:var(--cream)}
   .faq dl{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){.wall::before,.strip{animation:none}.store{transition:none}}
+
+/* ---- Shared by the platform and about pages ---- */
+.hero.page-hero .hero-body{padding-bottom:clamp(48px,8vh,96px)}
+.note-small{margin-top:16px;font-size:15px;color:#b9aea1}
+.breadcrumbs{font-size:14px;color:#b9aea1;margin-bottom:14px}
+.breadcrumbs a{text-decoration:none}.breadcrumbs span{margin:0 8px;opacity:.6}
+
+/* Android phone: flat black edge, punch-hole camera */
+.android{--w:300px;position:relative;width:var(--w);flex:none;aspect-ratio:1080/2424;border-radius:calc(var(--w)*.13);padding:calc(var(--w)*.026);
+  background:linear-gradient(135deg,#3a3a3c,#111113 30%,#0b0b0c 70%,#3a3a3c);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 44px 80px -28px rgba(0,0,0,.6),0 18px 34px -14px rgba(0,0,0,.4)}
+.android .scr{position:relative;width:100%;height:100%;border-radius:calc(var(--w)*.105);overflow:hidden;background:#000}
+.android .scr>picture{display:block;width:100%;height:100%}
+.android .scr img{width:100%;height:100%;object-fit:cover}
+.android .scr::after{content:"";position:absolute;top:calc(var(--w)*.03);left:50%;transform:translateX(-50%);width:calc(var(--w)*.04);height:calc(var(--w)*.04);border-radius:50%;background:#000;box-shadow:0 0 0 2px rgba(255,255,255,.04)}
+.on-light .android{box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 44px 70px -30px rgba(60,40,20,.5),0 16px 30px -16px rgba(60,40,20,.35)}
+.hero-pic .android{--w:clamp(256px,23vw,320px)}
+.pic .android{--w:clamp(250px,24vw,310px)}
+.widgets.stack{grid-template-columns:1fr}
+.widgets.stack picture:first-child{grid-column:auto}
+
+/* Everything list */
+.all h2{margin-bottom:12px}
+.all .lede{color:var(--mut);font-size:19px;max-width:36em}
+.all .facts{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none;gap:18px 48px;margin-top:36px}
+.callout{margin-top:44px;padding:24px 28px;border-radius:20px;background:var(--paper);box-shadow:0 0 0 1px var(--line);max-width:760px}
+.callout h3{font-size:20px;margin-bottom:6px}
+.callout p{color:var(--mut)}
+
+/* About */
+.portrait{justify-self:center;width:min(100%,240px);height:auto;aspect-ratio:1;border-radius:28px;object-fit:cover;box-shadow:0 30px 60px -24px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.08)}
+.doc{max-width:720px;margin:0 auto}
+.doc h2{font-size:clamp(26px,2.6vw,34px);margin:48px 0 14px}
+.doc h2:first-child{margin-top:0}
+.doc p{font-size:18px;color:#3f3830;margin-bottom:14px}
+.doc a{font-weight:600}
+
+@media (max-width:880px){
+  .all .facts{grid-template-columns:1fr}
+  .hero-pic .android{--w:250px}
+  .portrait{width:180px;justify-self:start}
+}
