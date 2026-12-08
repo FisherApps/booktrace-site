@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#1b191b">
   <title>Booktrace: Book Tracker App With a Bookshelf Widget | iPhone &amp; Android</title>
   <meta name="description" content="Booktrace is a book tracking app that puts your books on a bookshelf that looks like yours. Photograph your spines, arrange the shelf, put it on your home screen, and track what you read. iPhone and Android.">
   <meta name="robots" content="index,follow,max-image-preview:large">
@@ -20,10 +20,10 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/app-icon.png">
-  <link rel="preload" href="/assets/raw-ios-shelf.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="preload" href="/assets/home/shelf-tbr.webp" as="image" type="image/webp" fetchpriority="high">
   <link rel="preload" href="/assets/fonts/tiktok-sans-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/tiktok-sans-500.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css?v=20261207e">
+  <link rel="stylesheet" href="/home.css?v=20261208a">
   <script src="/analytics.js" defer></script>
   <script type="application/ld+json">
   {
@@ -53,106 +53,109 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="page top">
-    <a class="logo" href="/"><img src="/assets/app-icon.png" alt="" width="34" height="34">Booktrace</a>
-    <nav aria-label="Main">
-      <a href="/iphone/">iPhone</a>
-      <a href="/android/">Android</a>
-      <a href="/about/">About</a>
-    </nav>
-    <a class="cta" href="#get">Get the app</a>
-  </header>
-
-  <main id="main">
-    <section class="page hero">
-      <div class="copy">
+  <section class="hero on-dark">
+    <div class="wall" aria-hidden="true"></div>
+    <header class="top">
+      <a class="logo" href="/"><img src="/assets/app-icon.png" alt="" width="34" height="34">Booktrace</a>
+      <nav aria-label="Main"><a href="/iphone/">iPhone</a><a href="/android/">Android</a><a href="/about/">About</a></nav>
+    </header>
+    <div class="hero-body" id="main">
+      <div>
         <h1>The book tracker that looks like your bookshelf.</h1>
-        <p class="lede">Log what you read, and every book lands on a shelf you arrange, spine out. Put that shelf on your home screen and watch it fill up.</p>
+        <p class="lede">Track print books, ebooks and audiobooks. Every book lands on a shelf you arrange, spine out, and that shelf lives on your home screen.</p>
         <div class="stores">
           <a class="store" href="https://apps.apple.com/app/id6800459830"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.9c0-2.6 2.1-3.9 2.2-4-1.2-1.8-3.1-2-3.8-2-1.6-.2-3.2 1-4 .9-.8 0-2-1-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.4-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.9 1.4-3-.1 0-2.7-1-2.7-3.7ZM14 5.2c.7-.9 1.2-2.1 1.1-3.2-1.1 0-2.4.7-3.2 1.6-.7.8-1.3 2-1.1 3.1 1.2.1 2.4-.6 3.2-1.5Z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
           <a class="store" href="https://play.google.com/store/apps/details?id=com.brianfisher.bookapp.android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.2.2-.3.6-.3 1v17.6c0 .4.1.8.3 1l9.9-9.8-9.9-9.8Zm10.9 10.8 2.9 2.9-11.7 6.7c-.4.2-.8.3-1.1.2l9.9-9.8Zm0-2L4.6 1.2c.3-.1.7 0 1.1.2l11.7 6.7-2.9 2.9Zm3.9-2.4 3.1 1.8c.9.5.9 1.4 0 1.9l-3.1 1.8-3.1-3 3.1-2.5Z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
         </div>
       </div>
-      <div class="stage">
-        <div class="phone side left"><img src="/assets/raw-ios-home.webp" width="640" height="1391" alt="Booktrace home screen: reading Quicksilver by Callie Hart, chapter 25, 5 hours 16 minutes left, and a 51-day streak"></div>
-        <div class="phone side right"><img src="/assets/raw-android-widget.webp" width="640" height="1436" alt="A phone home screen with two Booktrace bookshelf widgets"></div>
-        <div class="phone main"><img src="/assets/raw-ios-shelf.webp" width="900" height="1957" alt="A Booktrace shelf called My TBR: 47 books on three shelves with a bust and a cactus" fetchpriority="high"></div>
+      <div class="hero-pic">
+        <div class="iphone"><div class="scr"><img src="/assets/home/shelf-tbr.webp" width="804" height="1748" fetchpriority="high" alt="A Booktrace shelf called My TBR: 38 books on three shelves with Happy Place facing out, a white bust, a cactus and a potted plant"></div></div>
+        <div class="chip honey"><span class="num">38</span><span><b>books on My TBR</b>arranged by hand</span></div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="page section row" id="tracking">
-      <div class="copy">
-        <h2>Track your reading</h2>
-        <p class="lede">Tap start when you sit down to read, or just update your page when you’re done. Booktrace remembers where you are and how long you’ve been reading.</p>
-        <ul class="facts">
-          <li><b>Print books and ebooks</b> by the page, with how many are left.</li>
-          <li><b>Audiobooks</b> by the minute, with how much time is left at your speed.</li>
-          <li><b>A calendar</b> that shows the cover of what you read each day, plus your streak, goals and stats.</li>
-        </ul>
-      </div>
-      <div class="panel">
-        <div class="phone"><img src="/assets/raw-android-calendar.webp" width="640" height="1436" loading="lazy" alt="Booktrace calendar for October with a book cover on each reading day: 25 hours 41 minutes across 31 days, 57 sessions"></div>
-      </div>
-    </section>
-
-    <section class="page section row flip" id="add">
-      <div class="copy">
-        <h2>Add a whole shelf with one photo</h2>
-        <p class="lede">On iPhone, take a picture of a row of books and Booktrace adds every one of them, with spines that look like your copies.</p>
-        <p>You can also add books one at a time by barcode, cover, spine photo or search, on iPhone and Android.</p>
-      </div>
-      <div class="panel honey">
-        <video class="clip" src="/assets/scan-shelf.mp4" poster="/assets/scan-shelf.webp" width="540" height="960" autoplay muted loop playsinline preload="none" aria-label="Screen recording: Booktrace photographs a row of books in a bookshop, picks out 13 spines, and adds them to a My TBR shelf"></video>
-      </div>
-    </section>
-
-    <section class="band" id="widget">
-      <div class="page">
-        <div class="head">
-          <h2>Your shelf, on your home screen</h2>
-          <p>Pick any shelf, like your TBR or what you’re reading now, and put it on your home screen as a widget. It looks just like it does in the app.</p>
+  <main>
+    <section class="sec on-light" id="tracking">
+      <div class="wrap split">
+        <div class="text">
+          <h2>Pick up right where you left off.</h2>
+          <p class="lede">Tap start when you sit down to read, or just update your page when you’re done. Booktrace remembers where you are and how long you’ve been reading.</p>
+          <ul class="facts">
+            <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11"/><path d="m9.5 14.5 3 3 6-7"/></svg><span><b>Print books and ebooks</b> by the page, with how many are left.</span></li>
+            <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11"/><path d="m9.5 14.5 3 3 6-7"/></svg><span><b>Audiobooks</b> by the minute, with how much time is left at your speed.</span></li>
+            <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11"/><path d="m9.5 14.5 3 3 6-7"/></svg><span><b>A calendar</b> with the cover of what you read each day, plus your streak, goals and stats.</span></li>
+          </ul>
         </div>
-        <div class="shots">
-          <figure><img class="photo" src="/assets/ios-widget-photo.webp" width="880" height="1100" loading="lazy" alt="A photo of an iPhone home screen with a large Booktrace bookshelf widget: a candle, a cat, a globe and rows of Emily Henry and Sarah J. Maas books"><figcaption>iPhone</figcaption></figure>
-          <figure><div class="phone"><img src="/assets/raw-android-widget.webp" width="640" height="1436" loading="lazy" alt="An Android home screen with two Booktrace bookshelf widgets"></div><figcaption>Android</figcaption></figure>
+        <div class="pic">
+          <div class="iphone"><div class="scr"><img src="/assets/home/reading-home.webp" width="804" height="1748" loading="lazy" alt="Booktrace home screen: reading Quicksilver by Callie Hart, chapter 25, with 5 hours 16 minutes left at your pace"></div></div>
+          <div class="chip c1"><img src="/assets/home/cover-quicksilver.webp" alt="" width="48" height="48" style="width:48px;height:48px"><span><b>Quicksilver</b>Chapter 25, 5h 16m left</span></div>
+          <div class="chip c2"><span class="num">51</span><span><b>days in a row</b>your reading streak</span></div>
         </div>
       </div>
     </section>
 
-    <section class="page section row" id="arrange">
-      <div class="copy">
-        <h2>Make the shelf yours</h2>
-        <p class="lede">Drag books into any order you want, stack them, or turn your favourite to face out. You can add little decorations like a plant or a candle, and change the colour of the wood and the background.</p>
-      </div>
-      <div class="panel">
-        <div class="phone"><img src="/assets/raw-android-customize.webp" width="640" height="1436" loading="lazy" alt="Booktrace shelf settings: wood finish, background colour and wallpapers, with a night-sky wallpaper behind the shelf"></div>
+    <section class="sec on-light" id="add" style="padding-top:0">
+      <div class="wrap split flip">
+        <div class="text">
+          <h2>Add a whole shelf with one photo.</h2>
+          <p class="lede">On iPhone, take a picture of a row of books and Booktrace adds every one of them, with spines that look like your copies.</p>
+          <p class="small">You can also add books one at a time by barcode, cover, spine photo or search, on iPhone and Android.</p>
+        </div>
+        <div class="pic">
+          <div class="iphone"><div class="scr"><video src="/assets/home/scan-row.mp4" poster="/assets/home/scan-row.webp" autoplay muted loop playsinline preload="none" aria-label="Screen recording: Booktrace photographs a row of books on a shelf, picks out 14 spines and adds them to a TBR shelf"></video></div></div>
+          <div class="chip honey c3"><span class="num">14</span><span><b>books added</b>from one photo</span></div>
+        </div>
       </div>
     </section>
 
-    <section class="page switch">
-      <div class="box">
+    <section class="sec honeyband" id="widget">
+      <div class="wrap split">
+        <div class="photo"><img src="/assets/home/widget-photo.webp" width="1080" height="1350" loading="lazy" alt="A photo of an iPhone home screen with a large Booktrace bookshelf widget: a candle, a cat, a globe and rows of Emily Henry and Sarah J. Maas books"></div>
+        <div class="text">
+          <h2>Your shelf, on your home screen.</h2>
+          <p class="lede">Pick any shelf, like your TBR or what you’re reading now, and put it on your home screen. It looks just like it does in the app, and it fills up as you read.</p>
+          <p class="lede">Small, medium and large, on iPhone and <a href="/android/">on Android</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec darkband" id="arrange">
+      <div class="wrap split flip">
+        <div class="text">
+          <h2>Make the shelf yours.</h2>
+          <p class="lede">Drag books into any order, stack them, or turn a favourite to face out. Add a plant, a candle or a cat, and pick the wood and the wallpaper.</p>
+          <div class="swatches"><img src="/assets/home/wall-lights.webp" width="112" height="168" loading="lazy" alt="Lights wallpaper"><img src="/assets/home/wall-starfall.webp" width="112" height="168" loading="lazy" alt="Starfall wallpaper"><img src="/assets/home/wall-rose.webp" width="112" height="168" loading="lazy" alt="Rose wallpaper"><img src="/assets/home/wall-cottage.webp" width="112" height="168" loading="lazy" alt="Cottage wallpaper"><img src="/assets/home/wall-academia.webp" width="112" height="168" loading="lazy" alt="Academia wallpaper"><img src="/assets/home/wall-winter.webp" width="112" height="168" loading="lazy" alt="Winter wallpaper"></div>
+        </div>
+        <div class="film"><video src="/assets/home/arrange-hand.mp4" poster="/assets/home/arrange-hand.webp" autoplay muted loop playsinline preload="none" aria-label="Video: a finger drags books around a Booktrace shelf called Winter TBR on an iPhone"></video></div>
+      </div>
+    </section>
+
+    <section class="sec gr on-light" id="goodreads">
+      <div class="wrap">
         <h2>Leaving Goodreads?</h2>
-        <div class="copy">
-          <p class="lede">Export your Goodreads library and import the file. Your shelves, ratings and finish dates come with it, and your books are on a shelf in a minute.</p>
-          <p>There’s no account to make, and no social feed. Your library stays on your phone.</p>
-          <p>Want something social instead? <a href="/goodreads-alternatives/">Here’s how eight Goodreads alternatives compare</a>, including the ones that aren’t Booktrace.</p>
+        <p class="lede">Export your Goodreads library and import the file. Your shelves, ratings and finish dates come with it, and your books are on a shelf in a minute. There’s no account to make and no social feed.</p>
+        <p class="small">Want something social instead? <a href="/goodreads-alternatives/">Here’s how eight Goodreads alternatives compare</a>, including the ones that aren’t Booktrace.</p>
+      </div>
+      <div class="strip" aria-hidden="true"></div>
+    </section>
+
+    <section class="sec on-light" style="padding-top:0">
+      <div class="wrap">
+        <div class="maker">
+          <img src="/assets/brian-480.jpg" width="480" height="480" alt="Brian Fisher" loading="lazy">
+          <div>
+            <blockquote>“I built Booktrace on my own, so every message lands with me. I read all of them.”</blockquote>
+            <p>Brian Fisher, who makes Booktrace. Ideas and bugs to <a href="mailto:brian@booktrace.app">brian@booktrace.app</a>.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="page maker">
-      <div class="inner">
-        <img src="/assets/brian.jpg" width="240" height="240" alt="Brian Fisher" loading="lazy">
-        <div>
-          <blockquote>“I built Booktrace on my own, so every message lands with me. I read all of them.”</blockquote>
-          <p>Brian Fisher, who makes Booktrace. Ideas and bugs to <a href="mailto:brian@booktrace.app">brian@booktrace.app</a>.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="page faq" aria-labelledby="faq-title">
-      <h2 id="faq-title">Questions</h2>
-      <dl>
+    <section class="sec faq on-light" aria-labelledby="faq-title" style="padding-top:0">
+      <div class="wrap">
+        <h2 id="faq-title">Questions</h2>
+        <dl>
         <div><dt>Is Booktrace on Android?</dt><dd>Yes, it’s on Google Play, and on the App Store for iPhone and iPad. A few features are iPhone-only for now. <a href="/android/">See what’s on Android</a>.</dd></div>
         <div><dt>How do I add books?</dt><dd>Scan the barcode, take a photo of the cover or the spine, or search by title. On iPhone you can also photograph a whole row of books at once.</dd></div>
         <div><dt>Does it work for audiobooks and ebooks?</dt><dd>Yes. Print books and ebooks are tracked by page and audiobooks by the minute, and they all sit on the same shelves.</dd></div>
@@ -162,22 +165,22 @@
         <div><dt>Do I need an account?</dt><dd>No. There are no accounts, logins or public profiles, and no social feed. Your library stays on your phone.</dd></div>
         <div><dt>Something not working?</dt><dd>Send it from the You tab in the app, or email <a href="mailto:brian@booktrace.app">brian@booktrace.app</a>. I read every message.</dd></div>
       </dl>
+      </div>
     </section>
 
-    <section class="get" id="get">
-      <div class="page">
-        <h2>Put your books on a shelf.</h2>
-        <div class="stores">
+    <section class="get on-dark" id="get">
+      <div class="wall" aria-hidden="true"></div>
+      <h2>Put your books on a shelf.</h2>
+      <div class="stores">
           <a class="store" href="https://apps.apple.com/app/id6800459830"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.9c0-2.6 2.1-3.9 2.2-4-1.2-1.8-3.1-2-3.8-2-1.6-.2-3.2 1-4 .9-.8 0-2-1-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.4-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.9 1.4-3-.1 0-2.7-1-2.7-3.7ZM14 5.2c.7-.9 1.2-2.1 1.1-3.2-1.1 0-2.4.7-3.2 1.6-.7.8-1.3 2-1.1 3.1 1.2.1 2.4-.6 3.2-1.5Z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
           <a class="store" href="https://play.google.com/store/apps/details?id=com.brianfisher.bookapp.android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.2.2-.3.6-.3 1v17.6c0 .4.1.8.3 1l9.9-9.8-9.9-9.8Zm10.9 10.8 2.9 2.9-11.7 6.7c-.4.2-.8.3-1.1.2l9.9-9.8Zm0-2L4.6 1.2c.3-.1.7 0 1.1.2l11.7 6.7-2.9 2.9Zm3.9-2.4 3.1 1.8c.9.5.9 1.4 0 1.9l-3.1 1.8-3.1-3 3.1-2.5Z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
         </div>
-      </div>
     </section>
   </main>
 
   <footer>
-    <div class="page brand"><a class="logo" href="/"><img src="/assets/app-icon.png" alt="" width="34" height="34" loading="lazy">Booktrace</a><p>The book tracker that looks like your bookshelf.</p></div>
-    <div class="page links">
+    <div class="wrap"><div class="brand"><a class="logo" href="/"><img src="/assets/app-icon.png" alt="" width="34" height="34" loading="lazy">Booktrace</a><p>The book tracker that looks like your bookshelf.</p></div>
+    <div class="links">
       <a href="/iphone/">iPhone</a>
       <a href="/android/">Android</a>
       <a href="/goodreads-alternatives/">Goodreads alternatives</a>
@@ -190,7 +193,7 @@
       <a href="/privacy.html">Privacy</a>
       <a href="/terms.html">Terms</a>
       <span class="made">Made by Brian Fisher</span>
-    </div>
+    </div></div>
   </footer>
 </body>
 </html>
