@@ -4,23 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#1b191b">
-  <title>Audiobook Listening Stats, Sessions and Calendar | Booktrace</title>
-  <meta name="description" content="Track audiobook listening time, sessions, streaks, narrators, and the books behind every listening day with Booktrace for iPhone.">
+  <title>Audiobook Listening Stats: What to Count, Where to See Them | Booktrace</title>
+  <meta name="description" content="Time listened isn't runtime: at 1.5x a 12-hour book takes 8. Which listening stats matter, what Audible's stats miss, and how to see all of yours.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://booktrace.app/audiobook-listening-stats/">
-  <meta name="apple-itunes-app" content="app-id=6800459830, app-argument=https://booktrace.app/audiobook-listening-stats/">
   <meta property="og:site_name" content="Booktrace">
-  <meta property="og:title" content="Audiobook Listening Stats That Remember the Books">
-  <meta property="og:description" content="See listening time, sessions, streaks, and a calendar made from the audiobook covers that filled your month.">
+  <meta property="og:title" content="Audiobook listening stats: what to count, and where to see them">
+  <meta property="og:description" content="Time listened isn't runtime. Which listening stats matter, what Audible's stats miss, and how to see all of yours.">
   <meta property="og:url" content="https://booktrace.app/audiobook-listening-stats/">
   <meta property="og:type" content="article">
   <meta property="og:image" content="https://booktrace.app/assets/og-booktrace-2026.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Audiobook Listening Stats | Booktrace">
-  <meta name="twitter:description" content="Track the time, sessions, streaks, narrators, and books behind your listening habit.">
   <meta name="twitter:image" content="https://booktrace.app/assets/og-booktrace-2026.jpg">
-  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../assets/app-icon.png">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/app-icon.png">
   <link rel="preload" href="/assets/fonts/tiktok-sans-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/tiktok-sans-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/home/cover-wall-head.avif" as="image" type="image/avif" fetchpriority="high">
@@ -30,15 +27,20 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {"@type": "ListItem", "position": 1, "name": "Booktrace", "item": "https://booktrace.app/"},
-      {"@type": "ListItem", "position": 2, "name": "Audiobook listening stats", "item": "https://booktrace.app/audiobook-listening-stats/"}
+    "@graph": [
+      {"@type": "Article", "headline": "Audiobook listening stats: what to count, and where to see them", "datePublished": "2026-09-01", "dateModified": "2026-12-08",
+       "author": {"@type": "Person", "@id": "https://booktrace.app/about/#brian-fisher", "name": "Brian Fisher", "url": "https://booktrace.app/about/"},
+       "publisher": {"@type": "Organization", "name": "Booktrace", "url": "https://booktrace.app/"},
+       "image": "https://booktrace.app/assets/og-booktrace-2026.jpg",
+       "mainEntityOfPage": "https://booktrace.app/audiobook-listening-stats/"},
+      {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Booktrace", "item": "https://booktrace.app/"},
+        {"@type": "ListItem", "position": 2, "name": "Listening stats", "item": "https://booktrace.app/audiobook-listening-stats/"}]}
     ]
   }
   </script>
 </head>
-<body class="resource-page">
+<body class="resource-page guide-page">
   <a class="skip" href="#main">Skip to content</a>
   <section class="hero art-hero on-dark">
     <div class="wall" aria-hidden="true"></div>
@@ -47,72 +49,71 @@
       <nav aria-label="Main"><a href="/iphone/">iPhone</a><a href="/android/">Android</a><a href="/about/">About</a></nav>
     </header>
     <div class="art-head" id="main">
-      <p class="breadcrumbs"><a href="../">Booktrace</a><span>/</span>Listening stats</p>
-      <h1>Audiobook stats that remember the books.</h1>
-      <p class="lede">See how much you listened, how often you returned, and which stories filled each day—not just another total disconnected from your library.</p>
-      <p class="ctas"><a class="cta" href="https://apps.apple.com/app/id6800459830">Track your listening</a></p>
+      <p class="breadcrumbs"><a href="/">Booktrace</a><span>/</span>Listening stats</p>
+      <h1>Audiobook listening stats: what to count, and where to see them</h1>
+      <p class="lede">The listening stat that matters most is the time you actually spent, which is not the books’ runtime: at 1.5×, a 12-hour book takes 8 hours. Audible shows totals for what you heard in Audible only. To see all your listening, from any app, with the books behind the numbers, log it in a tracker. Booktrace shows your hours, sessions and a calendar of covers by month, year and all time.</p>
     </div>
   </section>
 
   <main class="art on-light">
     <div class="art-body">
-<section class="resource-hero shell feature-resource-hero">
-      
-      <div class="feature-resource-phone phone"><img src="../assets/stats.webp" width="1320" height="2868" alt="Booktrace audiobook listening statistics showing a cover-art calendar, monthly listening time, session count, average session, and longest session"></div>
-    </section>
-
-    <section class="resource-band"><div class="shell benefit-grid">
-      <article><span class="benefit-mark lilac-mark">13h</span><h2>Real listening time</h2><p>Booktrace records the minutes you actually spent listening, including the playback speed used for each session.</p></article>
-      <article><span class="benefit-mark mint-mark">17</span><h2>Sessions, not guesses</h2><p>Start a live session or add one afterward. Your monthly total is built from individual moments you can inspect and edit.</p></article>
-      <article><span class="benefit-mark amber-mark">▦</span><h2>A calendar of covers</h2><p>Each listening day shows the books that were part of it, so the month remains connected to the stories behind the numbers.</p></article>
-    </div></section>
-
-    <section class="resource-article shell">
-      <div class="article-intro"><h2>A listening history with context.</h2></div>
-      <div class="article-columns">
-        <div>
-          <h3>Time across days, months, and books</h3>
-          <p>See monthly and all-time listening totals alongside session count, average session length, and longest session. Open a day to understand exactly where the total came from.</p>
-          <h3>Progress that respects playback speed</h3>
-          <p>An audiobook has a published runtime, but that is not always how long it takes you. Booktrace keeps story duration and actual listening time separate, so both remain useful.</p>
+<article class="guide page">
+      <header class="guide-head">
+        
+        
+        <div class="byline">
+          <img src="/assets/brian-480.jpg" alt="" width="48" height="48">
+          <p>By <a href="/about/">Brian Fisher</a>, who makes Booktrace. Updated December 8, 2026.</p>
         </div>
-        <div>
-          <h3>Streaks without turning reading into homework</h3>
-          <p>A streak can make a habit visible without becoming the point of the habit. Booktrace shows listening days and goals while keeping the books themselves at the center.</p>
-          <h3>Narrators and your wider library</h3>
-          <p>Your statistics connect back to finished books, current listens, genres, and narrators. That makes it possible to remember not only what you heard, but who performed it.</p>
-        </div>
-      </div>
-    </section>
+      </header>
 
-    <section class="resource-band">
-      <div class="shell resource-grid">
-        <article class="resource-prose">
-          
-          <h2>Published runtime is not the same as your listening time.</h2>
-          <p>A 12-hour audiobook can take less time at 1.5×, more time when you pause and revisit passages, or many separate sessions spread across a month. Booktrace keeps the book’s published duration beside the sessions that make up your actual listening life.</p>
-          <p>That distinction makes the statistics useful: you can see the scale of a story, the time you gave it, and the pattern that brought you to the end.</p>
-        </article>
-        <div class="resource-prose">
-          
-          <h2>Start with the books, then look at the totals.</h2>
-          <p>The cover calendar gives each listening day context before the numbers aggregate it. Revisit a month to see which books shared the commute, which narrator kept returning, and whether your sessions were short and frequent or long and occasional.</p>
-          <p>Stats are there to help you notice your habit—not to turn listening into a contest.</p>
-        </div>
-      </div>
-    </section>
+      <section class="guide-section" id="what">
+        <h2>Which listening stats are worth tracking?</h2>
+        <ul>
+          <li><b>Time listened</b>, at your speed. It’s the honest measure of how much of your week went to books.</li>
+          <li><b>Book time</b>, how far the stories moved. Divide it by time listened and you get your average speed.</li>
+          <li><b>Sessions</b>: how many, how long a typical one is, and your longest. It tells you whether you listen in commutes or in long weekends.</li>
+          <li><b>Listening days</b>, and the streak they add up to.</li>
+          <li><b>Books finished</b>, by month and year, for goals.</li>
+        </ul>
+      </section>
 
-    <section class="related-resources shell">
-      <h2>More ways to understand your listening</h2>
-      <div class="related-grid">
-        <a href="../"><span>The full app</span><strong>Book tracker for iPhone and Android</strong><p>Audiobooks, print books, and ebooks in one library—every session, page, and chapter.</p></a>
-        <a href="../audiobook-speed-calculator/"><span>Free tool</span><strong>Audiobook speed calculator</strong><p>Calculate listening time at any playback speed.</p></a>
-        <a href="../audiobook-journal/"><span>Listening history</span><strong>Audiobook journal</strong><p>Keep chapters, notes, sessions, ratings, and shelves together.</p></a>
-        <a href="../audiobook-narrator-tracker/"><span>Performance</span><strong>Narrator tracker</strong><p>Remember the voices behind the books you love.</p></a>
-        <a href="../track-audiobooks-across-apps/"><span>One history</span><strong>Track across listening apps</strong><p>Keep Audible, Libby, Spotify, and the rest together.</p></a>
-        <a href="../audible-listening-stats/"><span>Beyond one service</span><strong>Audible listening stats</strong><p>See why a cross-app history tells the fuller story.</p></a>
-      </div>
-    </section>
+      <section class="guide-section" id="audible">
+        <h2>Where are your Audible listening stats?</h2>
+        <p>Inside the Audible app, which shows the listening time it recorded, with badges for milestones. Two limits: it only counts what you played in Audible, so library loans in Libby and audiobooks on Spotify are missing, and it can’t be exported to anything else. <a href="/audible-listening-stats/">More on Audible’s stats</a>, and <a href="/track-audiobooks-across-apps/">how to track listening across apps</a>.</p>
+      </section>
+
+      <section class="guide-section" id="booktrace">
+        <h2>What does Booktrace show you?</h2>
+        <p>Every session you log stores the time you listened, your playback speed and how far the book moved, so your totals are real time, not runtime. The stats page shows the month, the year or all time: total hours, number of sessions, your typical session and your longest, and a calendar where each day carries the cover of the book you listened to. Open any day to see the sessions behind it.</p>
+        <p>The same numbers drive your streak and reading goal, and print books and ebooks count alongside audiobooks, by page.</p>
+        <div class="shot-grid">
+          <figure><picture><source srcset="/assets/home/calendar-nov.avif" type="image/avif"><img src="/assets/home/calendar-nov.webp" width="900" height="1957" loading="lazy" alt="Booktrace calendar for November with a book cover on every day: 22 hours 38 minutes across 30 days, 51 sessions, a typical session of 25 minutes and a longest of 1 hour 10 minutes"></picture><figcaption>The month view: a cover for each day, then hours, sessions, typical and longest session.</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="questions">
+        <h2>Questions</h2>
+        <dl class="qa">
+          <dt>Do Audible’s stats include Libby or Spotify?</dt>
+          <dd>No. Each app only counts what was played in it.</dd>
+          <dt>Can Booktrace import my Audible stats?</dt>
+          <dd>No, Audible doesn’t make them available to other apps. You log sessions in Booktrace, live or afterwards. Libby and Goodreads exports can be imported.</dd>
+          <dt>How do I work out my listening speed?</dt>
+          <dd>Book time divided by time listened. Booktrace stores both for every session. For one book, the <a href="/audiobook-speed-calculator/">speed calculator</a> shows how long it takes at each speed.</dd>
+        </dl>
+      </section>
+
+      <section class="related-resources">
+        <h2>More from Booktrace</h2>
+        <div class="related-grid">
+          <a href="/audiobook-journal/"><span>Journal</span><strong>Audiobook journal</strong><p>Notes and sessions for every listen.</p></a>
+          <a href="/best-audiobook-tracker-app/"><span>Compare</span><strong>Best audiobook tracker</strong><p>Booktrace, Bookmory and Bookly for listeners.</p></a>
+          <a href="/audiobook-length/"><span>Lengths</span><strong>Audiobook lengths</strong><p>Runtimes for popular audiobooks and series.</p></a>
+        </div>
+      </section>
+
+    </article>
     </div>
   </main>
 
