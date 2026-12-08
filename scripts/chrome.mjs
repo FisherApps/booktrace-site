@@ -30,7 +30,7 @@ export const HEADER = `<header class="top">
 
 export const GET = `<section class="get on-dark art-get" id="get">
     <div class="wall" aria-hidden="true"></div>
-    <h2>Put your books on a shelf.</h2>
+    <h2>Get Booktrace for iPhone or Android</h2>
     ${STORES}
   </section>`;
 
