@@ -2,7 +2,7 @@
 
 > Booktrace is a book tracker for iPhone and Android where your books sit spine out on a wooden shelf you arrange, and any shelf can go on your home screen as a widget. A photo of a book's spine becomes that book's spine on the shelf; on iPhone you can photograph a whole row of a real bookshelf and every spine is added. Print books and ebooks are tracked by page and audiobooks by the minute, with a reading timer, streaks, goals and a calendar of covers.
 
-Booktrace is a paid app (weekly, yearly or lifetime purchase; no free version). There is no Booktrace account and no social feed: the library stays on the phone. Goodreads and Libby export files can be imported. Optional spoiler-aware AI chat about a book sends the conversation and current reading position to an AI provider. Some features (whole-row shelf photos, the TBR crate, Live Activities, Siri Shortcuts, the reading map) are iPhone-only for now.
+Booktrace is free to download with a free trial (3 days on the $4.99 weekly plan, 1 week on the $49.99 yearly plan), then a subscription or a one-time $79.99 Lifetime purchase. There is no Booktrace account and no social feed: the library stays on the phone. Goodreads and Libby export files can be imported. Optional spoiler-aware AI chat about a book sends the conversation and current reading position to an AI provider. Some features (whole-row shelf photos, the TBR crate, Live Activities, Siri Shortcuts, the reading map) are iPhone-only for now.
 
 ## Primary links
 
